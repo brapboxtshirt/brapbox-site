@@ -873,17 +873,27 @@ section.fq-grp{padding-block:0}.fq-list{gap:clamp(28px,4vw,44px)}
 @media (max-width:760px){#reviews .rv2{margin-inline:calc(-1*max(16px,calc((100vw - 1320px)/2 + 16px)));padding-inline:max(16px,calc((100vw - 1320px)/2 + 16px));scroll-padding-inline:max(16px,calc((100vw - 1320px)/2 + 16px))}}
 .wp2{padding-block:clamp(56px,7vw,96px) 0}
 /* two ways to order */
-.ch2{padding-block:clamp(28px,4vw,48px) 0}
-.ch2-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,22px)}
-.ch2-card{display:grid;grid-template-rows:auto 1fr;border:1px solid var(--line);border-radius:var(--r-lg,22px);overflow:hidden;background:var(--bg2)}
-.ch2-img{aspect-ratio:16/8;overflow:hidden;background:#17171a}
-.ch2-img img{width:100%;height:100%;object-fit:cover;display:block}
-.ch2-two{display:grid;grid-template-columns:1fr 1fr;gap:2px}
-.ch2-body{padding:clamp(18px,2.4vw,26px);display:grid;gap:8px;align-content:start}
-.ch2-body h2{margin:2px 0 0;font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.05}
-.ch2-body p{margin:0;color:var(--muted)}
-.ch2-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
-@media (max-width:760px){.ch2-grid{grid-template-columns:1fr}.ch2-img{aspect-ratio:16/7}}
+.lane{padding-block:0}
+.ln-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 28px;margin-bottom:clamp(18px,2.4vw,28px)}
+.ln-head h2{margin:0}
+.ln-head p{margin:0;max-width:26rem;color:var(--muted)}
+.ln-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:clamp(12px,1.6vw,18px)}
+.ln-card{position:relative;display:block;aspect-ratio:4/3;border-radius:var(--r-lg);overflow:hidden;background:#141416;color:#fff;text-decoration:none;isolation:isolate;border:1px solid var(--line);transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s}
+.ln-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .5s;filter:saturate(.9)}
+.ln-card::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,10,12,.55) 0%,rgba(10,10,12,0) 30%,rgba(10,10,12,.15) 50%,rgba(10,10,12,.92) 100%)}
+.ln-card::after{content:"";position:absolute;left:0;bottom:0;height:5px;width:34%;background:repeating-linear-gradient(-45deg,var(--brand) 0 10px,#111 10px 20px);transition:width .5s cubic-bezier(.2,.7,.2,1)}
+.ln-num{position:absolute;top:12px;left:16px;font-size:clamp(2.6rem,4.2vw,3.6rem);font-weight:900;font-stretch:125%;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.75);letter-spacing:-.02em}
+.ln-badge{position:absolute;top:20px;right:18px;font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;padding:7px 11px;border-radius:999px;background:rgba(10,10,12,.7);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px)}
+.ln-badge.hot{background:var(--brand);border-color:var(--brand);color:#111;font-weight:700}
+.ln-body{position:absolute;left:16px;right:76px;bottom:20px;display:grid;gap:6px}
+.ln-t{font-size:clamp(1.4rem,2.2vw,1.85rem);font-weight:900;font-stretch:125%;text-transform:uppercase;line-height:.95}
+.ln-s{font-size:.92rem;color:rgba(255,255,255,.78)}
+.ln-go{position:absolute;right:16px;bottom:20px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--brand);color:#111;font-size:1.4rem;font-weight:800;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.ln-card:hover,.ln-card:focus-visible{transform:translateY(-4px);border-color:var(--brand)}
+.ln-card:hover img,.ln-card:focus-visible img{transform:scale(1.07);filter:saturate(1.1)}
+.ln-card:hover::after,.ln-card:focus-visible::after{width:100%}
+.ln-card:hover .ln-go,.ln-card:focus-visible .ln-go{transform:translateX(5px) rotate(-45deg)}
+@media (max-width:760px){.ln-card{aspect-ratio:2/1}.ln-num{font-size:2.3rem;top:10px;left:14px}.ln-badge{top:14px;right:14px}.ln-body{left:14px;bottom:18px;right:72px}.ln-go{width:44px;height:44px;right:14px;bottom:18px}}
 
 .wp2-in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
 .wp2-num{margin:14px 0 0;line-height:.85;font-weight:900;font-stretch:125%;font-size:clamp(5rem,11vw,9.5rem);color:var(--brand);display:flex;align-items:flex-start}
@@ -1233,22 +1243,6 @@ section.fq-grp{padding-block:0}.fq-list{gap:clamp(28px,4vw,44px)}
   </div>
 </header>
 
-<!-- TWO WAYS TO ORDER (2026-12-01) -->
-<section class="ch2" aria-label="How to order">
-  <div class="wrap ch2-grid">
-    <div class="ch2-card">
-      <div class="ch2-img"><img src="p/1244.jpg" alt="Custom tees on the press at BrapBox" width="1200" height="900" loading="lazy" decoding="async"></div>
-      <div class="ch2-body"><span class="tag">12+ pieces</span><h2>Custom shirts &amp; hoodies</h2><p>Tell us what you need and Antonio sends you a quote.</p>
-      <div class="ch2-btns"><a class="btn hot" href="#studio">Get a quote <span class="ar">→</span></a></div></div>
-    </div>
-    <div class="ch2-card">
-      <div class="ch2-img ch2-two"><img src="p/1125.jpg" alt="Custom snapback hats made at BrapBox" width="900" height="1200" loading="lazy" decoding="async"><img src="p/1405.jpg" alt="Die-cut stickers printed at BrapBox" width="1200" height="900" loading="lazy" decoding="async"></div>
-      <div class="ch2-body"><span class="tag">Order online now</span><h2>Hats &amp; stickers</h2><p>Pick it, upload your logo and pay online.</p>
-      <div class="ch2-btns"><a class="btn hot" href="/printed-hats/">Order hats <span class="ar">→</span></a><a class="btn" href="/custom-stickers/">Order stickers <span class="ar">→</span></a></div></div>
-    </div>
-  </div>
-</section>
-
 <div class="wrap clients-lab"><span class="tag">Most recent clients</span></div>
 <div class="clients" aria-label="Most recent clients"><div class="track" id="clients"></div></div>
 
@@ -1323,6 +1317,32 @@ section.fq-grp{padding-block:0}.fq-list{gap:clamp(28px,4vw,44px)}
       </div>
     </div>
     <div class="rv2-cta"><p><span class="rv2-stars" aria-hidden="true">★★★★★</span>Worked with us? We'd love to hear about it.</p><a class="rv2-gbtn" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener"><svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.2 5.5-4.7 7.2l7.6 5.9c4.4-4.1 6.9-10.1 6.9-17.6z"/><path fill="#FBBC05" d="M10.6 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C1 16.6 0 20.2 0 24s1 7.4 2.7 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.6-5.9c-2.1 1.4-4.9 2.3-8.3 2.3-6.2 0-11.5-4.1-13.4-9.8l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg><span>Review us on Google</span><span class="ar" aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+<!-- PICK YOUR LANE (2026-12-01 v2) -->
+<section class="lane" aria-label="How to order">
+  <div class="wrap">
+    <div class="ln-head"><h2 class="wide">Pick your <em>lane.</em></h2><p>Big run? Get a quote. Hats or stickers? Order online in minutes.</p></div>
+    <div class="ln-grid">
+      <a class="ln-card" href="#studio">
+        <img src="p/1244.jpg" alt="Custom tees on the press at BrapBox" width="1200" height="900" loading="lazy" decoding="async">
+        <span class="ln-num" aria-hidden="true">01</span><span class="ln-badge">Get a quote</span>
+        <span class="ln-body"><span class="ln-t">Shirts &amp; hoodies</span><span class="ln-s">12+ pieces · Screen print or DTF</span></span>
+        <span class="ln-go" aria-hidden="true">→</span>
+      </a>
+      <a class="ln-card" href="/printed-hats/">
+        <img src="p/1125.jpg" alt="Custom printed hats made at BrapBox" width="900" height="1200" loading="lazy" decoding="async">
+        <span class="ln-num" aria-hidden="true">02</span><span class="ln-badge hot">Order online</span>
+        <span class="ln-body"><span class="ln-t">Hats</span><span class="ln-s">24+ hats · Full color printed</span></span>
+        <span class="ln-go" aria-hidden="true">→</span>
+      </a>
+      <a class="ln-card" href="/custom-stickers/">
+        <img src="p/1405.jpg" alt="Die-cut stickers printed at BrapBox" width="1200" height="900" loading="lazy" decoding="async">
+        <span class="ln-num" aria-hidden="true">03</span><span class="ln-badge hot">Order online</span>
+        <span class="ln-body"><span class="ln-t">Stickers</span><span class="ln-s">Packs from 50 · Square, circle or die cut</span></span>
+        <span class="ln-go" aria-hidden="true">→</span>
+      </a>
+    </div>
   </div>
 </section>
 <section id="watch">
