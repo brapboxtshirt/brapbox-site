@@ -82,5 +82,6 @@ export async function onRequestPost({ request, env }) {
     console.log("square checkout failed", r.status, JSON.stringify(j.errors || j).slice(0, 500));
     return json({ ok: false, error: "square_error" }, 502);
   }
-  return json({ ok: true, url });
+  const value = items.reduce((t, x) => t + x.q * x.st.cents, 0) / 100;
+  return json({ ok: true, url, value });
 }
