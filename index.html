@@ -2,6 +2,22 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','701520456673046');fbq('track','PageView');
+(function(){var P=location.pathname,S=/^\/(printed-hats|custom-stickers)\//.test(P),L=function(k,v){try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch(_){}};
+var paid=new URLSearchParams(location.search).get("paid");
+if(paid&&/^BB-[HS][\d-]+$/.test(paid)&&!L("bbpx_done_"+paid)){var v=parseFloat(L("bbpx_val_"+paid));L("bbpx_done_"+paid,"1");
+fbq('track','Purchase',{value:v>0?v:0,currency:'USD',content_name:/^BB-H/.test(paid)?'Printed hats':'Custom stickers'},{eventID:paid});}
+var F=window.fetch;if(!F)return;
+window.fetch=function(u,o){var p=F.apply(this,arguments);try{var m=/\/api\/(lead|hat-checkout|sticker-checkout)$/.exec(String(typeof u==="string"?u:(u&&u.url)||"").split("?")[0]),b={};
+if(m&&o&&String(o.method).toUpperCase()==="POST"){try{b=JSON.parse(o.body)}catch(_){}
+p.then(function(r){if(!r.ok)return;r.clone().json().then(function(j){if(!j||!j.ok)return;
+if(m[1]==="lead"){if(S)return;fbq('track','Lead',{content_name:b.type==="visit"?'Shop visit':P.indexOf('/contact')===0?'Contact form':'Quote request'},b.ref?{eventID:b.ref}:undefined);}
+else{var v=+j.value||0;if(b.ref)L("bbpx_val_"+b.ref,String(v));fbq('track','InitiateCheckout',{value:v,currency:'USD',content_name:m[1]==="hat-checkout"?'Printed hats':'Custom stickers'});}}).catch(function(){})}).catch(function(){});}}catch(_){}return p;};})();
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=701520456673046&ev=PageView&noscript=1"></noscript>
 <title>Screen Printing &amp; Custom Shirts in Huntington Beach, CA | BrapBox</title>
 <meta name="description" content="Custom screen printing, DTF and embroidery in Huntington Beach, CA. Tees, hoodies, hats and more from 12 pieces, 10–14 day turnaround. Get a fast quote.">
 <link rel="canonical" href="https://www.brapboxscreenprinting.com/">
