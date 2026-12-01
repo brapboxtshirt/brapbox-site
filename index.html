@@ -856,6 +856,19 @@ section.fq-grp{padding-block:0}.fq-list{gap:clamp(28px,4vw,44px)}
 #reviews .rv2 figure{box-shadow:none}
 @media (max-width:760px){#reviews .rv2{margin-inline:calc(-1*max(16px,calc((100vw - 1320px)/2 + 16px)));padding-inline:max(16px,calc((100vw - 1320px)/2 + 16px));scroll-padding-inline:max(16px,calc((100vw - 1320px)/2 + 16px))}}
 .wp2{padding-block:clamp(56px,7vw,96px) 0}
+/* two ways to order */
+.ch2{padding-block:clamp(28px,4vw,48px) 0}
+.ch2-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,22px)}
+.ch2-card{display:grid;grid-template-rows:auto 1fr;border:1px solid var(--line);border-radius:var(--r-lg,22px);overflow:hidden;background:var(--bg2)}
+.ch2-img{aspect-ratio:16/8;overflow:hidden;background:#17171a}
+.ch2-img img{width:100%;height:100%;object-fit:cover;display:block}
+.ch2-two{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.ch2-body{padding:clamp(18px,2.4vw,26px);display:grid;gap:8px;align-content:start}
+.ch2-body h2{margin:2px 0 0;font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.05}
+.ch2-body p{margin:0;color:var(--muted)}
+.ch2-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+@media (max-width:760px){.ch2-grid{grid-template-columns:1fr}.ch2-img{aspect-ratio:16/7}}
+
 .wp2-in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
 .wp2-num{margin:14px 0 0;line-height:.85;font-weight:900;font-stretch:125%;font-size:clamp(5rem,11vw,9.5rem);color:var(--brand);display:flex;align-items:flex-start}
 .wp2-num i{font-style:normal;font-size:.5em;margin-left:.04em;line-height:1}
@@ -1203,6 +1216,22 @@ section.fq-grp{padding-block:0}.fq-list{gap:clamp(28px,4vw,44px)}
     </div>
   </div>
 </header>
+
+<!-- TWO WAYS TO ORDER (2026-12-01) -->
+<section class="ch2" aria-label="How to order">
+  <div class="wrap ch2-grid">
+    <div class="ch2-card">
+      <div class="ch2-img"><img src="p/1244.jpg" alt="Custom tees on the press at BrapBox" width="1200" height="900" loading="lazy" decoding="async"></div>
+      <div class="ch2-body"><span class="tag">12+ pieces</span><h2>Custom shirts &amp; hoodies</h2><p>Tell us what you need and Antonio sends you a quote.</p>
+      <div class="ch2-btns"><a class="btn hot" href="#studio">Get a quote <span class="ar">→</span></a></div></div>
+    </div>
+    <div class="ch2-card">
+      <div class="ch2-img ch2-two"><img src="p/1125.jpg" alt="Custom snapback hats made at BrapBox" width="900" height="1200" loading="lazy" decoding="async"><img src="p/1405.jpg" alt="Die-cut stickers printed at BrapBox" width="1200" height="900" loading="lazy" decoding="async"></div>
+      <div class="ch2-body"><span class="tag">Order online now</span><h2>Hats &amp; stickers</h2><p>Pick it, upload your logo and pay online.</p>
+      <div class="ch2-btns"><a class="btn hot" href="/printed-hats/">Order hats <span class="ar">→</span></a><a class="btn" href="/custom-stickers/">Order stickers <span class="ar">→</span></a></div></div>
+    </div>
+  </div>
+</section>
 
 <div class="wrap clients-lab"><span class="tag">Most recent clients</span></div>
 <div class="clients" aria-label="Most recent clients"><div class="track" id="clients"></div></div>
