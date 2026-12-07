@@ -42,7 +42,7 @@ else{var v=+j.value||0;if(b.ref)L("bbpx_val_"+b.ref,String(v));fbq('track','Init
 <link rel="icon" type="image/png" href="p/logo-64.png">
 <link rel="apple-touch-icon" href="p/logo.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" as="image" href="v/hero.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="v/hero-m.jpg" media="(max-aspect-ratio: 3/4) and (max-width: 820px)" fetchpriority="high"><link rel="preload" as="image" href="v/hero.jpg" media="not all and (max-aspect-ratio: 3/4) and (max-width: 820px)" fetchpriority="high">
 <!-- SEO: keep this structured data in sync with the visible FAQ (const FAQ) and the shop details. -->
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -1231,7 +1231,8 @@ section.fq-grp{padding-block:0}.fq-list{gap:clamp(28px,4vw,44px)}
 <!-- HERO -->
 <header class="hero" id="hero">
   <div class="hero-media" id="heroMedia">
-    <video id="heroVid" data-src="v/hero.mp4" poster="v/hero.jpg" autoplay muted loop playsinline preload="none"></video>
+    <picture><source media="(max-aspect-ratio: 3/4) and (max-width: 820px)" srcset="v/hero-m.jpg" width="600" height="720"><img id="heroImg" src="v/hero.jpg" alt="" width="1280" height="720" fetchpriority="high"></picture>
+    <video id="heroVid" data-src="v/hero.mp4" autoplay muted loop playsinline preload="none"></video>
   </div>
   <div class="wrap hero-inner">
     <span class="tag" style="animation:fade 1s .3s var(--ease) both">Screen printing &amp; embroidery + full color DTF printing</span>
@@ -1548,15 +1549,15 @@ section.fq-grp{padding-block:0}.fq-list{gap:clamp(28px,4vw,44px)}
   ];
 
   // ---------- progress, hero scroll ----------
-  const prog=$("progress"),hm=$("heroMedia"),hv=$("heroVid"),hero=$("hero");
+  const prog=$("progress"),hm=$("heroMedia"),hv=$("heroVid"),hi=$("heroImg"),hero=$("hero");
   function onScroll(){
     const h=document.documentElement,max=h.scrollHeight-innerHeight;prog.style.transform=`scaleX(${max>0?scrollY/max:0})`;
     if(!reduce){const p=Math.min(1,Math.max(0,scrollY/(hero.offsetHeight*.9)));
-      hm.style.clipPath=`inset(${p*6}% ${p*4}% ${p*10}% ${p*4}% round ${p*32}px)`;hv.style.transform=`scale(${1.08-p*.08}) translateY(${p*40}px)`;}
+      hm.style.clipPath=`inset(${p*6}% ${p*4}% ${p*10}% ${p*4}% round ${p*32}px)`;hv.style.transform=hi.style.transform=`scale(${1.08-p*.08}) translateY(${p*40}px)`;}
     statementTick();
   }
   addEventListener("scroll",onScroll,{passive:true});
-  {const go=()=>{if(hv.dataset.src){hv.preload="auto";hv.src=hv.dataset.src;delete hv.dataset.src;}hv.play&&hv.play().catch(()=>{});};document.readyState==="complete"?setTimeout(go,0):addEventListener("load",()=>setTimeout(go,0),{once:true});}
+  {const go=()=>{if(hv.dataset.src){hv.poster=hi.currentSrc||hi.src;hv.preload="auto";hv.src=hv.dataset.src;delete hv.dataset.src;}hv.play&&hv.play().catch(()=>{});};document.readyState==="complete"?setTimeout(go,0):addEventListener("load",()=>setTimeout(go,0),{once:true});}
 
   // reviews loop: pause while touched
   {const L=$("rvList");if(L){L.addEventListener("touchstart",()=>L.classList.add("hold"),{passive:true});L.addEventListener("touchend",()=>setTimeout(()=>L.classList.remove("hold"),2500),{passive:true});}}
