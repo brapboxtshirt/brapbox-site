@@ -10,10 +10,10 @@ https://brapbox-site.pages.dev/*
   Permissions-Policy: camera=(), microphone=(), geolocation=(), usb=(), interest-cohort=()
 
 /p/*
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
 
 /v/*
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
 
 /assets/*
   Cache-Control: public, max-age=86400
