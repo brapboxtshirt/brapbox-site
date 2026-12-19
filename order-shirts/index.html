@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KPW5N220LD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KPW5N220LD');</script>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];var d=0,go=function(){if(d)return;d=1;t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)};if(/[?&]paid=/.test(f.location.search))go();else{['pointerdown','keydown','touchstart','wheel'].forEach(function(x){f.addEventListener(x,go,{once:!0,passive:!0})});f.addEventListener('load',function(){setTimeout(go,5000)})}}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','701520456673046');fbq('track','PageView');
+(function(){var P=location.pathname,S=/^\/(printed-hats|custom-stickers|order-shirts)\//.test(P),L=function(k,v){try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch(_){}};
+var paid=new URLSearchParams(location.search).get("paid");
+if(paid&&/^BB-[HST][\d-]+$/.test(paid)&&!L("bbpx_done_"+paid)){var v=parseFloat(L("bbpx_val_"+paid));L("bbpx_done_"+paid,"1");
+fbq('track','Purchase',{value:v>0?v:0,currency:'USD',content_name:/^BB-H/.test(paid)?'Printed hats':/^BB-T/.test(paid)?'Custom t-shirts':'Custom stickers'},{eventID:paid});}
+var F=window.fetch;if(!F)return;
+window.fetch=function(u,o){var p=F.apply(this,arguments);try{var m=/\/api\/(lead|hat-checkout|sticker-checkout|tee-checkout)$/.exec(String(typeof u==="string"?u:(u&&u.url)||"").split("?")[0]),b={};
+if(m&&o&&String(o.method).toUpperCase()==="POST"){try{b=JSON.parse(o.body)}catch(_){}
+p.then(function(r){if(!r.ok)return;r.clone().json().then(function(j){if(!j||!j.ok)return;
+if(m[1]==="lead"){if(S)return;fbq('track','Lead',{content_name:b.type==="visit"?'Shop visit':P.indexOf('/contact')===0?'Contact form':'Quote request'},b.ref?{eventID:b.ref}:undefined);}
+else{var v=+j.value||0;if(b.ref)L("bbpx_val_"+b.ref,String(v));fbq('track','InitiateCheckout',{value:v,currency:'USD',content_name:m[1]==="hat-checkout"?'Printed hats':m[1]==="tee-checkout"?'Custom t-shirts':'Custom stickers'});}}).catch(function(){})}).catch(function(){});}}catch(_){}return p;};})();
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=701520456673046&ev=PageView&noscript=1"></noscript>
+<title>Order Custom T-Shirts Online in Huntington Beach, CA | BrapBox</title>
+<meta name="description" content="Order screen printed t-shirts online. Gildan 2000 or Next Level 3600, packs of 24 to 500, front print included. Year-end pricing through Jan 10.">
+<link rel="canonical" href="https://www.brapboxscreenprinting.com/order-shirts/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#101012">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BrapBox Screen Printing">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://www.brapboxscreenprinting.com/order-shirts/">
+<meta property="og:title" content="Order Custom T-Shirts Online in Huntington Beach, CA | BrapBox">
+<meta property="og:description" content="Order screen printed t-shirts online. Gildan 2000 or Next Level 3600, packs of 24 to 500, front print included. Year-end pricing through Jan 10.">
+<meta property="og:image" content="https://www.brapboxscreenprinting.com/p/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/p/logo-64.png">
+<link rel="apple-touch-icon" href="/p/logo.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="/assets/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.brapboxscreenprinting.com/order-shirts/#webpage","url":"https://www.brapboxscreenprinting.com/order-shirts/","name":"Order Custom T-Shirts Online | BrapBox","isPartOf":{"@id":"https://www.brapboxscreenprinting.com/#website"},"inLanguage":"en-US"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.brapboxscreenprinting.com/"},{"@type":"ListItem","position":2,"name":"Order custom t-shirts","item":"https://www.brapboxscreenprinting.com/order-shirts/"}]}]}</script>
+<style>
+.hs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,3vw,36px);align-items:start;margin-top:clamp(28px,4vw,44px)}
+@media (max-width:860px){.hs{grid-template-columns:1fr}}
+.hs-prev{position:sticky;top:96px;background:var(--bg2);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(16px,3vw,28px);text-align:center}
+@media (max-width:860px){.hs-prev{position:static}}
+.hs-prev svg{width:100%;max-width:440px;height:auto;display:block;margin:0 auto}
+.hs-stage{position:relative;max-width:440px;margin:0 auto;border-radius:var(--r);overflow:hidden}
+.hs-stage.photo{background:#fff;aspect-ratio:4/5;max-width:400px}
+#hsPhoto{display:block;width:100%;height:100%;object-fit:contain}
+.hs-arton{position:absolute;left:var(--ax,34%);top:var(--ay,26%);width:var(--aw,32%);height:var(--ah,22%);object-fit:contain;mix-blend-mode:multiply;pointer-events:none}
+.hs-arton.lt{mix-blend-mode:normal}
+.hs-views{display:flex;justify-content:center;gap:8px;margin-top:14px}
+.hs-views button{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:600 .88rem var(--sans);cursor:pointer}
+.hs-views button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.hs-cap{font-family:var(--mono);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.hs-panel{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(18px,3vw,32px)}
+.hs-track{display:flex;gap:6px;list-style:none;margin:0 0 22px;padding:0;counter-reset:s}
+.hs-track li{flex:1;font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:#82828B;border-top:3px solid var(--line);padding-top:8px;line-height:1.3}
+.hs-track li.on{color:var(--fg);border-color:var(--brand)}.hs-track li.done{color:var(--muted);border-color:var(--muted)}
+.hs-step h2{font-size:clamp(1.6rem,3.4vw,2.2rem);margin-bottom:6px}
+.hs-step>p.sub{color:var(--muted);margin-bottom:20px}
+.hs-step[data-s="1"],.hs-step[data-s="2"]{border-top:1px solid var(--line);padding-top:26px;margin-top:30px}
+.hs-step[data-s="0"] h2,.hs-step[data-s="1"] h2,.hs-step[data-s="2"] h2{font-size:clamp(1.4rem,2.8vw,1.8rem)}
+.hs-track{max-width:420px}
+.hs-lab{display:block;font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:22px 0 10px}
+.hs-lab:first-of-type{margin-top:0}
+.hs-hats{display:grid;grid-template-columns:1fr;gap:10px}
+.hs-price{font-style:normal;font-weight:700;color:var(--brand);font-size:.98rem;margin-top:2px}
+.hs-total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:14px;padding:14px 16px;border-radius:var(--r);background:color-mix(in srgb,var(--brand) 12%,var(--bg));border:1px solid color-mix(in srgb,var(--brand) 40%,var(--line))}
+.hs-total b{font-size:1.4rem}
+.hs-opt{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:14px;text-align:left;padding:16px 18px;border-radius:var(--r);border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit;cursor:pointer;transition:border-color .2s,background .2s}
+.hs-ot{display:grid;gap:4px;min-width:0}.hs-cq{display:grid;gap:4px;justify-items:center;cursor:text}.hs-cq span{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.hs-cq input{width:92px;font:700 1.25rem var(--sans);text-align:center;color:var(--fg);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:10px 6px}
+.hs-cq input:focus{border-color:var(--brand);outline:none}.hs-opt.has .hs-cq input{border-color:var(--brand)}
+.hs-opt b{font-size:1.05rem}.hs-opt span{color:var(--muted);font-size:.9rem;line-height:1.4}
+.hs-opt[aria-current=true]{border-color:var(--brand);background:color-mix(in srgb,var(--brand) 10%,var(--bg))}
+.hs-cols{display:flex;flex-wrap:wrap;gap:10px}
+.hs-cols button{width:38px;height:38px;border-radius:50%;border:2px solid rgba(255,255,255,.16);cursor:pointer;padding:0}
+.hs-cols button[aria-pressed=true]{outline:2px solid var(--brand);outline-offset:3px}
+.hs-cname{color:var(--muted);font-size:.92rem;margin-top:10px}
+.hs-in,.hs-panel textarea{width:100%;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 14px}
+.hs-in::placeholder,.hs-panel textarea::placeholder{color:#6A6870;opacity:1}
+.hs-panel textarea{min-height:90px;resize:vertical}
+.hs-qty{max-width:180px;font-size:1.3rem;font-weight:700;text-align:center}
+.hs-note{color:var(--muted);font-size:.9rem;margin-top:8px}
+.hs-note.low{color:var(--brand)}
+.hs-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hs-btns.three{grid-template-columns:repeat(3,1fr)}
+.hs-btns button{padding:14px 10px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:600 .95rem var(--sans);cursor:pointer}
+.hs-btns button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.hs-btns button.ship[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:#101012}
+.hs-date{margin-top:10px}
+.hs-2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+@media (max-width:480px){.hs-2{grid-template-columns:1fr}}
+.hs-drop{display:flex;align-items:center;gap:16px;padding:20px;border:1.5px dashed rgba(255,255,255,.22);border-radius:var(--r);background:var(--bg);cursor:pointer;position:relative}
+.hs-drop.over{border-color:var(--brand)}
+.hs-drop input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.hs-drop .ico{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--brand);color:var(--brand-ink);font-size:1.4rem;font-weight:800}
+.hs-drop .ico.ok{background:var(--lime)}
+.hs-drop b{display:block;word-break:break-word}.hs-drop small{color:var(--muted);font-size:.88rem}
+.hs-files{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+.hs-files li{display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:.92rem;color:var(--muted);padding:8px 12px;border:1px solid var(--line);border-radius:12px}
+.hs-files button{background:none;border:0;color:var(--muted);font-size:1.2rem;cursor:pointer;line-height:1}
+.hs-link{background:none;border:0;padding:0;color:var(--brand);font:600 .95rem var(--sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.hs-sum{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-bottom:18px}
+.hs-sum div{display:flex;justify-content:space-between;gap:14px;padding:11px 14px;border-top:1px solid var(--line);font-size:.93rem}
+.hs-sum div:first-child{border-top:0}.hs-sum span{color:var(--muted)}.hs-sum b{text-align:right;font-weight:600}
+.hs-nav{display:flex;justify-content:space-between;gap:10px;margin-top:26px}
+.hs-nav .btn[disabled]{opacity:.4;pointer-events:none}
+.hs-err{color:var(--brand);margin-top:12px;font-size:.95rem}.hs-err:empty{display:none}
+.hs-done{text-align:left}.hs-done h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:8px 0 10px}
+.hs-done .card2{display:grid;gap:4px;margin:18px 0;padding:16px 18px;border:1px solid var(--line);border-radius:var(--r)}
+.hs-done .card2 a{color:var(--fg);text-decoration:none}.hs-done .card2 a:hover{color:var(--brand)}
+.hs-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+/* white mockup section */
+.hs-prev{background:#fff;border-color:#fff;color:#16161a}
+.hs-stage,.hs-stage.photo{border-radius:0}
+.hs-views button{background:#fff;color:#16161a;border-color:#d9d9de}
+.hs-views button:hover{border-color:#9a9aa2}
+.hs-views button[aria-pressed=true]{background:#16161a;color:#fff;border-color:#16161a}
+.hs-cap{color:#6b6b73}
+.hs-prev :focus-visible{outline-color:#16161a}
+
+.hs-addr{margin-bottom:10px}
+.hs-nobg{display:grid;gap:4px;margin-top:12px}
+.hs-nobg button{display:inline-flex;align-items:center;gap:10px;justify-self:start;padding:10px 16px 10px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:600 .95rem var(--sans);cursor:pointer}
+.hs-nobg .sw{width:36px;height:20px;border-radius:999px;background:var(--line);position:relative;transition:background .2s}
+.hs-nobg .sw::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:var(--fg);transition:left .2s}
+.hs-nobg button[aria-pressed=true]{border-color:var(--brand)}.hs-nobg button[aria-pressed=true] .sw{background:var(--brand)}.hs-nobg button[aria-pressed=true] .sw::after{left:18px}
+.hs-nobg .hs-note{margin-top:0}
+.hs-hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hs-samp{margin:0}
+.hs-sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.hs-sgrid div{position:relative;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:#e9e9ec}
+.hs-sgrid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s}
+.hs-sgrid img.on{opacity:1}
+.hs-samp figcaption{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:#82828B;margin-top:10px;text-align:right}
+@media (max-width:860px){.hs-hero{grid-template-columns:1fr}.hs-samp{margin-top:6px}.hs-samp figcaption{text-align:left}}
+@media (prefers-reduced-motion:reduce){.hs-sgrid img{transition:none}}
+/* mockup on top, order sections side by side */
+.hs{grid-template-columns:1fr}
+.hs-prev{position:static;padding:clamp(14px,2.4vw,24px)}
+.hs-stage.photo{max-width:340px}
+.hs-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start}
+.hs-col2{min-width:0}
+.hs-step[data-s="1"]{border-top:0;padding-top:0;margin-top:0}
+.hs-step[data-s="3"],#hsDone{max-width:760px}
+@media (max-width:860px){.hs-grid{grid-template-columns:1fr;gap:0}.hs-step[data-s="1"]{border-top:1px solid var(--line);padding-top:26px;margin-top:30px}}
+
+/* t-shirt order page */
+.ts-sale{display:inline-block;font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-ink);background:var(--brand);padding:6px 12px;border-radius:999px;margin:4px 0 12px}
+.ts-sale.sm{margin:0 0 14px}
+.ts-from{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ts-from div{display:grid;gap:2px;padding:18px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg2)}
+.ts-from span{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.ts-from b{font-size:1.6rem;color:var(--brand)}.ts-from small{color:var(--muted);font-size:.85rem}
+.ts-styles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ts-styles button{display:grid;gap:4px;text-align:left;padding:14px 16px;border-radius:var(--r);border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit;cursor:pointer}
+.ts-styles button[aria-pressed=true]{border-color:var(--brand);background:color-mix(in srgb,var(--brand) 10%,var(--bg))}
+.ts-styles i{font-style:normal;font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.ts-styles b{font-size:1.05rem}.ts-styles span{color:var(--muted);font-size:.88rem;line-height:1.4}.ts-styles em{font-style:normal;font-weight:700;color:var(--brand)}
+@media (max-width:480px){.ts-styles{grid-template-columns:1fr}}
+.ts-packs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.ts-packs button{display:grid;gap:2px;padding:10px 6px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:700 1.1rem var(--sans);cursor:pointer}
+.ts-packs button small{font:500 .78rem var(--sans);color:var(--muted)}
+.ts-packs button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}.ts-packs button[aria-pressed=true] small{color:var(--bg)}
+.ts-sizes{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+@media (max-width:520px){.ts-sizes{grid-template-columns:repeat(4,1fr)}}
+.ts-sizes label{display:grid;gap:4px;justify-items:center;font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;color:var(--muted)}
+.ts-sizes small{font-size:.66rem;color:var(--brand)}
+.ts-sizes input{width:100%;font:700 1.1rem var(--sans);text-align:center;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:9px 2px}
+.ts-sizes input:focus{border-color:var(--brand);outline:none}
+.hs-btns button small{font-weight:500;opacity:.75}
+.ts-tbl{overflow-x:auto}
+.ts-tbl table{border-collapse:collapse;width:100%;max-width:620px;font-size:.95rem}
+.ts-tbl th,.ts-tbl td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left}
+.ts-tbl th{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.ts-tbl td b{color:var(--brand)}
+
+.hs-prev{padding:12px 16px}#tsStage{max-width:220px}#tsStage svg{max-width:220px}.hs-prev .hs-views{margin-top:6px}.hs-prev .hs-cap{margin-top:4px}
+
+
+.ts-packs{margin-top:12px}.ts-packs button{position:relative}
+.ts-packs small.fs{color:var(--lime);font-weight:700}.ts-packs button[aria-pressed=true] small.fs{color:#3d6b00}.ts-packs button.pop{border:2px solid var(--brand)}
+.ts-packs .pop-tag{position:absolute;top:-10px;left:50%;transform:translateX(-50%);white-space:nowrap;font:800 .64rem/1 var(--sans);letter-spacing:.04em;text-transform:uppercase;padding:4px 8px;border-radius:999px;background:var(--brand);color:var(--brand-ink)}
+
+
+.pb{position:relative;overflow:hidden;margin-top:clamp(24px,4vw,40px);border-radius:var(--r-lg);color:var(--brand-ink);background:radial-gradient(circle at 85% 30%,#ffc061 0,rgba(255,192,97,0) 45%),repeating-linear-gradient(-45deg,#F8991D 0 22px,#f39114 22px 44px)}
+.pb-tape{background:var(--brand-ink);color:var(--brand);overflow:hidden;white-space:nowrap;font:800 .8rem/1 var(--sans);letter-spacing:.14em;padding:10px 0}
+.pb-tape div{display:inline-block;animation:pbTape 28s linear infinite}
+@keyframes pbTape{to{transform:translateX(-50%)}}
+.pb-body{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center;padding:clamp(22px,4vw,44px)}
+@media (max-width:760px){.pb-body{grid-template-columns:1fr}}
+.pb-kick{display:inline-block;margin:0 0 10px;font:800 .78rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;background:var(--brand-ink);color:var(--brand);padding:7px 12px;border-radius:6px;transform:rotate(-2deg)}
+.pb-h{margin:0;font-weight:900;font-stretch:125%;text-transform:uppercase;line-height:.92;font-size:clamp(2.2rem,5.4vw,4.2rem);color:var(--brand-ink)}
+.pb-h span{font-size:.7em}.pb-h b{font-size:1.5em;color:#fff;-webkit-text-stroke:3px var(--brand-ink);paint-order:stroke fill;text-shadow:5px 5px 0 var(--brand-ink)}
+.pb-sub{margin:14px 0 0;font-size:1.05rem;font-weight:600;max-width:46ch}
+.pb-chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:16px 0 0;padding:0}
+.pb-chips li{font:700 .85rem var(--sans);padding:7px 12px 7px 28px;border-radius:999px;background:rgba(18,7,0,.1);border:1.5px solid var(--brand-ink);position:relative}
+.pb-chips li::before{content:"✓";position:absolute;left:11px;font-weight:900}
+.pb-cta{display:inline-flex;align-items:center;gap:10px;margin-top:20px;padding:15px 24px;border-radius:999px;background:var(--brand-ink);color:#fff;font:800 1.05rem var(--sans);text-decoration:none;box-shadow:5px 5px 0 rgba(18,7,0,.35);transition:transform .15s}
+.pb-cta:hover{transform:translate(-2px,-2px)}.pb-cta span{color:var(--brand)}
+.pb-art{position:relative;display:grid;justify-items:center;align-content:center;min-height:220px}
+.pb-tees{display:flex;align-items:flex-end;justify-content:center}
+.pb-tees svg{width:clamp(70px,10vw,124px);height:auto;filter:drop-shadow(0 10px 14px rgba(0,0,0,.3))}
+.pb-tees svg+svg{margin-left:-22px}.pb-tees svg:nth-child(odd){transform:rotate(-7deg)}.pb-tees svg:nth-child(even){transform:rotate(6deg) translateY(-8px)}
+.pb-stamp{position:relative;z-index:2;justify-self:end;margin:0 clamp(0px,2vw,24px) -18px 0;width:118px;height:118px;border-radius:50%;display:grid;place-content:center;text-align:center;background:var(--brand-ink);color:#fff;transform:rotate(12deg);box-shadow:0 0 0 5px var(--brand),0 0 0 8px var(--brand-ink),0 10px 24px rgba(0,0,0,.35)}
+.pb-stamp small{font:700 .7rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--brand)}
+.pb-stamp b{font:900 1.55rem/1 var(--sans);font-stretch:125%}
+.pb-stamp em{font:700 .68rem var(--sans);font-style:normal;color:var(--brand);margin-top:3px}
+@media (max-width:760px){.pb-art{min-height:180px}.pb-stamp{width:96px;height:96px}.pb-stamp b{font-size:1.25rem}}
+@media (prefers-reduced-motion:reduce){.pb-tape div{animation:none}}
+.pb+.hs{margin-top:20px}
+
+
+/* banner v3: photo panel */
+.pb-body{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:0;gap:0}
+.pb-copy{padding:clamp(22px,4vw,44px)}
+.pb-art{align-self:stretch;min-height:340px;background:linear-gradient(90deg,rgba(243,145,20,1) 0,rgba(243,145,20,0) 22%),linear-gradient(0deg,rgba(18,7,0,.55),rgba(18,7,0,0) 55%),url(/p/1117.jpg) center 85%/cover no-repeat;align-content:end;padding:0 18px 18px}
+.pb-art .pb-tees{justify-content:flex-end}
+.pb-stamp{position:absolute;top:18px;right:18px;margin:0}
+@media (max-width:760px){.pb-body{grid-template-columns:1fr}.pb-art{min-height:240px;background:linear-gradient(180deg,rgba(243,145,20,1) 0,rgba(243,145,20,0) 25%),linear-gradient(0deg,rgba(18,7,0,.55),rgba(18,7,0,0) 55%),url(/p/1117.jpg) center 85%/cover no-repeat}.pb-art .pb-tees{justify-content:center}.pb-stamp{top:22px;right:14px}}
+
+/* reviews: same as home page */
+#reviews{margin-top:clamp(40px,6vw,72px)}
+.rv2-head{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-bottom:24px}
+.rv2-title{font-size:clamp(1.5rem,2.4vw,2.1rem);font-weight:800;font-stretch:105%;text-transform:none;letter-spacing:-.01em;line-height:1.15;margin:0;color:var(--fg)}
+.rv2-score{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--fg)}
+.rv2-score b{font-stretch:125%;font-weight:900;font-size:clamp(2.4rem,4vw,3.4rem);line-height:.9;color:var(--brand)}
+.rv2-score small{display:block;color:var(--muted);font-size:.9rem;margin-top:4px}
+.rv2-stars{color:var(--brand);letter-spacing:2px;font-size:1rem}
+.rv2{overflow:hidden;padding:4px 0 14px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent)}
+.rv2-track{display:flex;width:max-content;animation:rvloop 120s linear infinite}
+.rv2:hover .rv2-track,.rv2:focus-within .rv2-track,.rv2.hold .rv2-track{animation-play-state:paused}
+@keyframes rvloop{to{transform:translateX(-50%)}}
+.rv2 figure{flex:0 0 260px;margin:0 14px 0 0;padding:22px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg2);display:grid;gap:12px;grid-template-rows:auto 1fr auto auto}
+.rv2 blockquote{margin:0;font-size:.95rem;line-height:1.5;color:#E7E4DF;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+.rv2 figcaption{font-weight:700;font-size:.92rem;color:var(--muted)}
+.rv2-more{font-size:.84rem;font-weight:600;color:var(--brand);text-decoration:none}
+@media (prefers-reduced-motion:reduce){.rv2{overflow-x:auto}.rv2-track{animation:none}}
+
+/* banner v4: photo slideshow */
+.pb-art{background:#1b1b1d;overflow:hidden;padding:0;min-height:380px}
+.pb-slides{position:absolute;inset:0}
+.pb-slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;opacity:0;transition:opacity 1s}
+.pb-slides img.on{opacity:1}
+.pb-art::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(243,145,20,1) 0,rgba(243,145,20,0) 18%)}
+.pb-stamp{z-index:3}
+.pb-cap{position:absolute;z-index:3;left:auto;right:14px;bottom:12px;font:600 .7rem var(--sans);letter-spacing:.06em;color:#fff;background:rgba(0,0,0,.45);padding:4px 9px;border-radius:999px}
+@media (max-width:760px){.pb-art{min-height:300px}.pb-art::after{background:linear-gradient(180deg,rgba(243,145,20,1) 0,rgba(243,145,20,0) 16%)}}
+@media (prefers-reduced-motion:reduce){.pb-slides img{transition:none}}
+</style>
+<div class="nav"><div class="wrap"><div class="bar">
+  <a class="logo" href="/" aria-label="BrapBox Screen printing, home"><img class="logo-img" src="/p/logo-96.png" alt="" width="40" height="40"><span class="logo-t"><b>BrapBox</b><small>Screen printing</small></span></a>
+  <nav class="links" aria-label="Main"><a href="/#studio">Quote</a><a href="/printed-hats/">Printed hats</a><a href="/custom-stickers/">Stickers</a><a href="/#faq">FAQ</a><a href="/#visit-us">Schedule a visit</a><a href="/contact/">Contact</a></nav>
+  <a class="navtel" href="tel:+17142749388" aria-label="Call BrapBox at 714-274-9388"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>714-274-9388</span></a>
+  <a class="btn hot sm" href="/#studio">Start a quote <span class="ar">→</span></a>
+  <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mnav" aria-label="Open menu"><i></i><i></i></button>
+</div>
+<nav class="mnav" id="mnav" aria-label="Main" hidden><a href="/">Home</a><a href="/#studio">Quote</a><a href="/order-shirts/" aria-current="page">Order shirts</a><a href="/printed-hats/">Printed hats</a><a href="/custom-stickers/">Stickers</a><a href="/#faq">FAQ</a><a href="/#visit-us">Schedule a visit</a><a href="/contact/">Contact</a><a class="mnav-tel" href="tel:+17142749388">Call 714-274-9388</a></nav>
+</div></div>
+<main class="svc"><div class="wrap">
+<div class="hs-hero"><div>
+<p class="crumbs"><a href="/">Home</a> / Order custom t-shirts</p>
+<p class="ts-sale">Year-end pricing · ends Jan 10</p>
+<h1>Order custom <em>t-shirts.</em></h1>
+<p class="lead">Pick your shirt, color and pack size, enter your sizes, upload your logo and pay online. We screen print it at our Huntington Beach shop.</p>
+</div>
+<div class="ts-from" aria-label="Starting prices">
+  <div><span>Gildan 2000</span><b>from $7.44</b><small>shirt + printing, no setup fees</small></div>
+  <div><span>Next Level 3600</span><b>from $8.54</b><small>shirt + printing, no setup fees</small></div>
+</div>
+</div>
+
+<section class="pb" aria-label="Year-end deal">
+  <div class="pb-tape" aria-hidden="true"><div>YEAR-END DEAL ★ ALL INCLUSIVE ★ NO SETUP FEES ★ FREE SHIPPING ON 144+ ★ YEAR-END DEAL ★ ALL INCLUSIVE ★ NO SETUP FEES ★ FREE SHIPPING ON 144+ ★&nbsp;</div></div>
+  <div class="pb-body">
+    <div class="pb-copy">
+      <p class="pb-kick">Year-end deal</p>
+      <h2 class="pb-h">Custom tees<br><span>from <b>$7.44</b></span></h2>
+      <p class="pb-sub">All inclusive: the t-shirt and the printing, no setup fees. Pick your pack, pay online, done.</p>
+      <ul class="pb-chips"><li>Shirt included</li><li>Front print included</li><li>No setup fees</li><li>Free shipping 144+</li></ul>
+      <a class="pb-cta" href="#order">Start your order <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="pb-art">
+      <div class="pb-stamp"><small>Ends</small><b>JAN 10</b><em id="pbLeft"></em></div>
+      <div class="pb-slides" id="pbSlides"><img src="/p/promo/stack-cream.jpg" alt="Stack of cream tees with a coffee shop logo" class="on" loading="eager"><img src="/p/promo/stack-navy.jpg" alt="Stack of navy tees with a realty logo" loading="lazy"><img src="/p/promo/stack-safety.jpg" alt="Stack of safety green tees with a construction logo" loading="lazy"><img src="/p/promo/stack-royal.jpg" alt="Stack of royal blue tees with a plumbing logo" loading="lazy"></div><span class="pb-cap">Sample designs</span>
+    </div>
+  </div>
+</section>
+<section class="hs" id="order" aria-label="Order custom t-shirts">
+  <div class="hs-prev" hidden style="display:none"><div class="hs-stage" id="tsStage"><div id="tsSvg" aria-hidden="true"></div></div>
+    <div class="hs-views" id="tsViews" role="group" aria-label="Shirt view"><button type="button" data-v="front" aria-pressed="true">Front</button><button type="button" data-v="back" aria-pressed="false">Back</button></div>
+    <p class="hs-cap" id="tsCap">Gildan 2000 · Black</p></div>
+  <div class="hs-panel">
+    <ol class="hs-track" id="tsTrack"><li>Your shirts</li><li>Finalize &amp; Pay</li></ol>
+    <form id="tsForm" novalidate>
+      <div class="hs-grid"><div class="hs-step" data-s="0">
+        <h2>Pick your shirt</h2><p class="sub">All inclusive: the shirt plus a 1 to 2 color front print. No setup fees.</p>
+        <span class="hs-lab">Shirt</span>
+        <div class="ts-styles" id="tsStyles" role="group" aria-label="Shirt style"></div>
+        <span class="hs-lab">Color</span>
+        <div class="hs-cols" id="tsCols" role="group" aria-label="Shirt color"></div>
+        <p class="hs-cname" id="tsCname"></p>
+        <span class="hs-lab">How many shirts?</span>
+        <div class="ts-packs" id="tsPacks" role="group" aria-label="Pack size"></div>
+        <span class="hs-lab">Sizes</span>
+        <div class="ts-sizes" id="tsSizes"></div>
+        <p class="hs-note" id="tsSizeNote"></p>
+        <div class="hs-total" id="tsTot"><span id="tsTotL"></span><b id="tsTotV"></b></div>
+      </div>
+      <div class="hs-col2"><div class="hs-step" data-s="1">
+        <h2>Your print</h2><p class="sub">1 to 2 colors per side. You'll get a proof before we print.</p>
+        <span class="hs-lab">Print location</span>
+        <div class="hs-btns" id="tsBack"><button type="button" data-v="0" aria-pressed="true">Front only</button><button type="button" data-v="1" aria-pressed="false">Front + back <small id="tsBackP"></small></button></div>
+        <span class="hs-lab">Front artwork</span>
+        <label class="hs-drop" id="tsDropF"><span class="ico" aria-hidden="true">↑</span><span><b>Tap to upload your front artwork</b><small>PNG, JPG, SVG, PDF, AI, EPS or PSD.</small></span><input type="file" id="tsFileF" multiple accept="image/png,image/jpeg,image/gif,image/svg+xml,image/webp,image/tiff,application/pdf,.ai,.eps,.psd,.tif,.tiff" aria-label="Upload your front artwork"></label>
+        <ul class="hs-files" id="tsFilesF"></ul>
+        <div id="tsDropBW" hidden><span class="hs-lab">Back artwork</span>
+        <label class="hs-drop" id="tsDropB"><span class="ico" aria-hidden="true">↑</span><span><b>Tap to upload your back artwork</b><small>PNG, JPG, SVG, PDF, AI, EPS or PSD.</small></span><input type="file" id="tsFileB" multiple accept="image/png,image/jpeg,image/gif,image/svg+xml,image/webp,image/tiff,application/pdf,.ai,.eps,.psd,.tif,.tiff" aria-label="Upload your back artwork"></label>
+        <ul class="hs-files" id="tsFilesB"></ul></div>
+        <p class="hs-note">Having trouble uploading? No problem. Send in your order, then email your artwork to us with your order number.</p>
+      </div>
+      <div class="hs-step" data-s="2">
+        <h2>When do you need them?</h2>
+        <span class="hs-lab">Deadline</span>
+        <div class="hs-btns"><button type="button" id="tsPickDate" aria-pressed="false">Pick a date</button><button type="button" id="tsFlex" aria-pressed="false">No hard deadline</button></div>
+        <input class="hs-in hs-date" id="tsDate" type="date" aria-label="Date you need the shirts" hidden>
+        <p class="hs-note" id="tsDateNote">Typical turnaround is 10–14 days after you approve your proof.</p>
+        <span class="hs-lab">Pickup or shipping (Required)</span>
+        <div class="hs-btns" id="tsShip"><button type="button" data-v="pickup" aria-pressed="true">In person pickup</button><button type="button" class="ship" data-v="ship" aria-pressed="false">Ship to me</button></div>
+        <p class="hs-note">We ship within the USA only.</p>
+      </div></div></div>
+      <div class="hs-step" data-s="3" hidden>
+        <h2>Finalize &amp; pay</h2><p class="sub">Send your order with your art, then pay securely with Square. We'll send a proof before we print.</p>
+        <div class="hs-sum" id="tsSum"></div>
+        <div class="hs-2"><input class="hs-in" id="tsName" placeholder="Your name" autocomplete="name" aria-label="Your name"><input class="hs-in" id="tsOrg" placeholder="Business or team (optional)" autocomplete="organization" aria-label="Business or team"></div>
+        <div class="hs-2"><input class="hs-in" type="email" id="tsEmail" placeholder="Email" autocomplete="email" aria-label="Email"><input class="hs-in" type="tel" id="tsPhone" placeholder="Phone" autocomplete="tel" aria-label="Phone"></div>
+        <span class="hs-lab">Preferred method of contact</span>
+        <div class="hs-btns three" id="tsCM"><button type="button" data-v="call" aria-pressed="false">Call</button><button type="button" data-v="text" aria-pressed="false">Text</button><button type="button" data-v="email" aria-pressed="false">Email</button></div>
+        <span class="hs-lab">Notes</span>
+        <textarea id="tsNotes" placeholder="Anything else? Ink colors, print size, event date" aria-label="Notes"></textarea>
+        <div class="hs-hp" aria-hidden="true"><input id="tsHp" tabindex="-1" autocomplete="off"></div>
+      </div>
+      <p class="hs-err" id="tsErr" role="alert"></p>
+      <div class="hs-nav" id="tsNav"><button type="button" class="btn" id="tsBackBtn">← Back</button><button type="button" class="btn hot" id="tsNext">Next <span class="ar">→</span></button></div>
+    </form>
+    <div class="hs-done" id="tsDone" hidden></div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap rv2-panel">
+    <div class="rv2-head">
+      <h2 class="rv2-title">What our clients say about us</h2>
+      <a class="rv2-score" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener"><b>4.9</b><span><span class="rv2-stars" aria-label="4.9 out of 5 stars">★★★★★</span><small>40 Google reviews →</small></span></a>
+    </div>
+    <div class="rv2" role="list" id="rvList">
+      <div class="rv2-track">
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“This place is amazing! Antonio has never let me down, crazy deadlines, and quality work! Highly recommend them to everyone. Thank you guys at BrapBox!”</blockquote><figcaption>Zachary H.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“These guys are great! They screen printed shirts for my small HVAC company and delivered a high quality print and embroidery every single time and on time.”</blockquote><figcaption>Juan E.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“This place was so awesome to work with! I need an order done last minute in a rush and he worked with me over the phone and fulfilled my order in amazing timing. Definitely will be using BrapBox for all future design needs!”</blockquote><figcaption>Emma W.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“Antonio and Adrian went above and beyond to help me get my logo printed on my polyester/cotton shirt within my limited time. I emailed like 3 other companies, but no one responded as fast as them and they got everything printed same day. Very professional and quick.”</blockquote><figcaption>Gabrielle C.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“We absolutely love BrapBox and Antonio! Great custom work, efficient, and so friendly to work with. If you or your small business need printing or embroidery, this is the place.”</blockquote><figcaption>Original Hot Yoga HB</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“I am involved with a group that dose an anual event. We purchase 200-300 shirts each year. Antonio and his guys have done the shirts for the past few years. We never know counts for the shirts until about a week before the event and they still get them done ahead of schedule. We always get compliments on the quality of the shirts.”</blockquote><figcaption>Dirk W.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“We had a complex shirt request with very specific color needs. Antonio and the team did an amazing job helping us to make sure the shirt turned out exactly as we wanted. We worked through color options, then when the selections came in they called me in to take a look to make sure all was well before they printed the whole round.”</blockquote><figcaption>Emalee S.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“I'm a general contractor who needed company shirts. Antonio was very helpful and patient with my design, and picking my shirts ..they did perfect work and got them done quickly.”</blockquote><figcaption>S.B Builders</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“I have ordered custom screen-printed t-shirts as well as embroidered hats several times. Always satisfied with the quality and speed of delivery.”</blockquote><figcaption>Frisili C.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“Any questions I had were answered quickly. The stickers came out great. I would highly recommend this business to anyone looking to get stickers or shirts made for their company.”</blockquote><figcaption>Makenna T.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“Best Place to get corporate uniforms printed. We have been going our work outing shirts and work uniforms printed here for years.. Go to company .. very quick turn around times”</blockquote><figcaption>Joshua S.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“super fast and reliable. always helping me out in a pinch with last minute orders. full color screen printing no problem done right! stickers? no problem.”</blockquote><figcaption>Alexander Y.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“This is our second order with Brapbox Printing . They are easy to work with and with ordering. Great communication. Quality of our T-shirts exceed our expectations.”</blockquote><figcaption>Brenda M.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“I've been working with this company to make rush shirts for my fraternity for 2 years now and the quality we receive is unmatched, not to mention the fast turn around time they provide!”</blockquote><figcaption>Jason F.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“If you're looking for high-quality custom stickers with quick turnaround and great customer service, I highly recommend them!”</blockquote><figcaption>Maria D.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“The shirts were awesome. Antonio and his team did an Amazing job. Loved it. My go-to shirt design team. Thank you!!”</blockquote><figcaption>Edgar A.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“Used there screen printing services 4 times now and every time the attention to detail and quality was precise !”</blockquote><figcaption>jake p.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“Their staff worked with me to design a logo for my team at work. Brapbox delivered high quality material t shirts. Logos and colors always look great!”</blockquote><figcaption>Robert M.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“I took a chance on them and I've made multiple orders since then and delivery was supper quick. Antonio is supper nice and easy to work with,”</blockquote><figcaption>Michael M.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“BrapBox did an excellent job on making shirts, sweatshirts, and stickers for us. Definitely recommend for anyone looking to get any work done.”</blockquote><figcaption>Brian</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“This is my go to screen printer. Delivers prompt responses and great quality work. Gives full attention to your business needs with no hassles. A+”</blockquote><figcaption>Miguel C.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure role="listitem"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“This place rocks. Quick turnaround and quality work ⚡️💪”</blockquote><figcaption>Hb Cult</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“This place is amazing! Antonio has never let me down, crazy deadlines, and quality work! Highly recommend them to everyone. Thank you guys at BrapBox!”</blockquote><figcaption>Zachary H.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“These guys are great! They screen printed shirts for my small HVAC company and delivered a high quality print and embroidery every single time and on time.”</blockquote><figcaption>Juan E.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“This place was so awesome to work with! I need an order done last minute in a rush and he worked with me over the phone and fulfilled my order in amazing timing. Definitely will be using BrapBox for all future design needs!”</blockquote><figcaption>Emma W.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“Antonio and Adrian went above and beyond to help me get my logo printed on my polyester/cotton shirt within my limited time. I emailed like 3 other companies, but no one responded as fast as them and they got everything printed same day. Very professional and quick.”</blockquote><figcaption>Gabrielle C.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“We absolutely love BrapBox and Antonio! Great custom work, efficient, and so friendly to work with. If you or your small business need printing or embroidery, this is the place.”</blockquote><figcaption>Original Hot Yoga HB</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“I am involved with a group that dose an anual event. We purchase 200-300 shirts each year. Antonio and his guys have done the shirts for the past few years. We never know counts for the shirts until about a week before the event and they still get them done ahead of schedule. We always get compliments on the quality of the shirts.”</blockquote><figcaption>Dirk W.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“We had a complex shirt request with very specific color needs. Antonio and the team did an amazing job helping us to make sure the shirt turned out exactly as we wanted. We worked through color options, then when the selections came in they called me in to take a look to make sure all was well before they printed the whole round.”</blockquote><figcaption>Emalee S.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“I'm a general contractor who needed company shirts. Antonio was very helpful and patient with my design, and picking my shirts ..they did perfect work and got them done quickly.”</blockquote><figcaption>S.B Builders</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“I have ordered custom screen-printed t-shirts as well as embroidered hats several times. Always satisfied with the quality and speed of delivery.”</blockquote><figcaption>Frisili C.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“Any questions I had were answered quickly. The stickers came out great. I would highly recommend this business to anyone looking to get stickers or shirts made for their company.”</blockquote><figcaption>Makenna T.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“Best Place to get corporate uniforms printed. We have been going our work outing shirts and work uniforms printed here for years.. Go to company .. very quick turn around times”</blockquote><figcaption>Joshua S.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“super fast and reliable. always helping me out in a pinch with last minute orders. full color screen printing no problem done right! stickers? no problem.”</blockquote><figcaption>Alexander Y.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“This is our second order with Brapbox Printing . They are easy to work with and with ordering. Great communication. Quality of our T-shirts exceed our expectations.”</blockquote><figcaption>Brenda M.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“I've been working with this company to make rush shirts for my fraternity for 2 years now and the quality we receive is unmatched, not to mention the fast turn around time they provide!”</blockquote><figcaption>Jason F.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“If you're looking for high-quality custom stickers with quick turnaround and great customer service, I highly recommend them!”</blockquote><figcaption>Maria D.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“The shirts were awesome. Antonio and his team did an Amazing job. Loved it. My go-to shirt design team. Thank you!!”</blockquote><figcaption>Edgar A.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“Used there screen printing services 4 times now and every time the attention to detail and quality was precise !”</blockquote><figcaption>jake p.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“Their staff worked with me to design a logo for my team at work. Brapbox delivered high quality material t shirts. Logos and colors always look great!”</blockquote><figcaption>Robert M.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“I took a chance on them and I've made multiple orders since then and delivery was supper quick. Antonio is supper nice and easy to work with,”</blockquote><figcaption>Michael M.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“BrapBox did an excellent job on making shirts, sweatshirts, and stickers for us. Definitely recommend for anyone looking to get any work done.”</blockquote><figcaption>Brian</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“This is my go to screen printer. Delivers prompt responses and great quality work. Gives full attention to your business needs with no hassles. A+”</blockquote><figcaption>Miguel C.</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      <figure aria-hidden="true"><span class="rv2-stars" aria-label="5 stars">★★★★★</span><blockquote>“This place rocks. Quick turnaround and quality work ⚡️💪”</blockquote><figcaption>Hb Cult</figcaption><a class="rv2-more" href="https://www.google.com/maps/search/?api=1&amp;query=BrapBox%20Screen%20Printing%20Huntington%20Beach" target="_blank" rel="noopener" tabindex="-1">Read full review on Google →</a></figure>
+      </div>
+    </div>
+    </div>
+</section>
+<section class="blk"><h2>Good to know</h2><ul class="facts"><li><b>All inclusive</b><span>Your price covers the t-shirt and the printing. No setup fees, no screen fees.</span></li><li><b>Packs</b><span>24, 36, 48, 72, 96, 144, 250 or 500 shirts. Split them across any sizes you want.</span></li><li><b>Shipping</b><span>USA only. Free standard ground shipping on 144 shirts or more. Or pick up at our Huntington Beach shop for free.</span></li><li><b>Turnaround</b><span>Typically 10–14 days after you approve your proof. Need it sooner? Call <a href="tel:+17142749388">714-274-9388</a>.</span></li><li><b>Proof first</b><span>We send a proof before anything gets printed.</span></li><li><b>Payment</b><span>Pay in full securely by card through Square when you send your order.</span></li></ul></section>
+<section class="blk"><h2>More from BrapBox</h2><div class="more"><a href="/screen-printing/">Screen printing</a><a href="/printed-hats/">Printed hats</a><a href="/custom-stickers/">Custom stickers</a><a href="/embroidery/">Embroidery</a></div></section>
+</div></main>
+<footer><div class="wrap"><div class="foot-brand"><img src="/p/logo.png" alt="BrapBox Inc. logo" width="120" height="120" loading="lazy"><div class="mega-wrap"><div class="mega" aria-hidden="true">BrapBox</div></div></div>
+<nav class="foot-links" aria-label="Services"><a href="/order-shirts/">Order t-shirts</a><a href="/screen-printing/">Screen printing</a><a href="/dtf-printing/">DTF printing</a><a href="/embroidery/">Embroidery &amp; hats</a><a href="/printed-hats/">Printed hats</a><a href="/custom-stickers/">Custom stickers</a><a href="/orange-county/">Orange County</a></nav><div class="foot-social"><a href="https://www.instagram.com/brapboxscreenprinting/" target="_blank" rel="noopener me" aria-label="BrapBox on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg><span>Instagram</span></a><a href="https://www.facebook.com/BrapBoxScreenPrinting" target="_blank" rel="noopener me" aria-label="BrapBox on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4V10.5H7.8v3h2.6V21z"/></svg><span>Facebook</span></a></div>
+<div class="foot"><span>© 2026 BrapBox Inc. · Screen printing &amp; embroidery · <a href="/#visit-us" class="footvisit">7501 Slater Ave, Ste K, Huntington Beach, CA 92647</a> · <a href="tel:+17142749388" class="footvisit">714-274-9388</a> · Mon–Fri 9 am – 5 pm</span><span>Payments by Square</span></div></div></footer>
+<script>
+(()=>{const b=document.getElementById("menuBtn"),m=document.getElementById("mnav");
+b.addEventListener("click",()=>{const o=m.hidden;m.hidden=!o;b.setAttribute("aria-expanded",String(o));});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&!m.hidden){m.hidden=true;b.setAttribute("aria-expanded","false");}});})();
+(()=>{
+const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
+// ---------- PRICING (cents) — keep in sync with functions/api/tee-checkout.js ----------
+const STYLES=[{id:"g2000",name:"Gildan 2000",tag:"Affordable run",desc:"Classic heavyweight cotton tee. Great for events, crews and giveaways.",cents:944},
+              {id:"nl3600",name:"Next Level 3600",tag:"Premium",desc:"Soft, fitted, retail-quality cotton tee.",cents:1054}];
+const PACK_OFF={24:0,36:25,48:50,72:75,96:100,144:125,250:150,500:200},PACKS=[24,36,48,72,96,144,250,500];
+const SIZES=["S","M","L","XL","2XL","3XL","4XL"],SIZE_UP={"2XL":200,"3XL":300,"4XL":400};
+const BACK_CENTS=300;
+const SHIP_CENTS=44,FREE_SHIP=144;
+// -------------------------------------------------------------------------------------
+const COLS=[["White","#F6F6F4",{g2000:"White",nl3600:"White"}],["Black","#17171A",{g2000:"Black",nl3600:"Black"}],["Navy","#1C2740",{g2000:"Navy",nl3600:"Midnight Navy"}],["Heather Gray","#A9AAAE",{g2000:"Sport Grey",nl3600:"Heather Gray"}],["Cream","#EDE3CC",{g2000:"Natural",nl3600:"Cream"}]];
+const money=c=>"$"+(c/100).toFixed(2),moneyR=c=>"$"+(c/100).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});
+const T={style:"g2000",col:"Black",pack:48,q:Object.fromEntries(SIZES.map(s=>[s,0])),back:false,inkF:1,inkB:1,view:"front",fF:[],fB:[],artF:null,artB:null,when:"",date:"",ship:"pickup",cm:"",step:0,skipArt:false};
+const PREVIEW=location.protocol==="file:"||/claude|anthropic|localhost|127\.0\.0\.1/i.test(location.hostname);
+const sty=()=>STYLES.find(s=>s.id===T.style),colr=()=>COLS.find(c=>c[0]===T.col),mill=()=>colr()[2][T.style];
+const unit=(st=T.style,p=T.pack)=>STYLES.find(s=>s.id===st).cents-PACK_OFF[p];
+const count=()=>SIZES.reduce((t,s)=>t+T.q[s],0);
+function lines(){return SIZES.filter(s=>T.q[s]).map(s=>({s,q:T.q[s],c:unit()+(SIZE_UP[s]||0)}));}
+const shipC=()=>T.ship==="ship"&&T.pack<FREE_SHIP?T.pack*SHIP_CENTS:0;
+const total=()=>lines().reduce((t,l)=>t+l.q*l.c,0)+(T.back?T.pack*BACK_CENTS:0)+shipC();
+// ---------- shirt drawing ----------
+function shade(h,a){const n=parseInt(h.slice(1),16);let r=n>>16,g=n>>8&255,b=n&255;const f=v=>Math.max(0,Math.min(255,Math.round(a<0?v*(1+a):v+(255-v)*a)));return "#"+[f(r),f(g),f(b)].map(v=>v.toString(16).padStart(2,"0")).join("");}
+function draw(){const c=colr()[1],light=parseInt(c.slice(1,3),16)+parseInt(c.slice(3,5),16)+parseInt(c.slice(5,7),16)>480,seam=shade(c,light?-.22:.2),ink=light?"#00000070":"#ffffff70",back=T.view==="back";
+  const BODY="M140 40 L105 52 L30 95 L58 170 L100 152 L100 390 L300 390 L300 152 L342 170 L370 95 L295 52 L260 40 C250 62 228 74 200 74 C172 74 150 62 140 40 Z";
+  const neck=back?`<path d="M140 40 C152 52 172 58 200 58 C228 58 248 52 260 40" fill="none" stroke="${seam}" stroke-width="3"/>`:`<path d="M140 40 C150 62 172 74 200 74 C228 74 250 62 260 40" fill="none" stroke="${seam}" stroke-width="5"/>`;
+  const art=back?(T.back?T.artB:null):T.artF,show=back?T.back:true;
+  const box=back?[130,100,140,170]:[140,105,120,120];
+  const ph=!show?`<text x="200" y="230" text-anchor="middle" font-family="Archivo,Arial" font-weight="700" font-size="14" fill="${ink}">No back print</text>`:art?`<image href="${art}" x="${box[0]}" y="${box[1]}" width="${box[2]}" height="${box[3]}" preserveAspectRatio="xMidYMin meet"/>`:`<g><rect x="${box[0]}" y="${box[1]}" width="${box[2]}" height="${box[3]*.7}" rx="10" fill="none" stroke="${ink}" stroke-width="2" stroke-dasharray="6 6"/><text x="200" y="${box[1]+box[3]*.35+6}" text-anchor="middle" font-family="Archivo,Arial" font-weight="800" font-size="16" fill="${ink}">YOUR LOGO</text></g>`;
+  $("tsSvg").innerHTML=`<svg viewBox="0 0 400 420" role="img"><defs><radialGradient id="tsLit" cx=".45" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></radialGradient></defs>
+    <ellipse cx="200" cy="400" rx="130" ry="10" fill="#000" opacity=".12"/>
+    <path d="${BODY}" fill="${c}" stroke="${seam}" stroke-width="2" stroke-linejoin="round"/>${ph}<path d="${BODY}" fill="url(#tsLit)"/>${neck}
+    <path d="M100 152 L100 120 M300 152 L300 120" stroke="${seam}" stroke-width="2"/></svg>`;
+  $("tsCap").textContent=`${sty().name} · ${T.col} · ${back?"Back":"Front"}`;}
+document.querySelectorAll("#tsViews button").forEach(b=>b.addEventListener("click",()=>{T.view=b.dataset.v;sync();}));
+// ---------- step 0 ----------
+STYLES.forEach(s=>{const b=document.createElement("button");b.type="button";b.dataset.v=s.id;b.innerHTML=`<i>${s.tag}</i><b>${s.name}</b><span>${s.desc}</span><em id="tsSP-${s.id}"></em>`;b.addEventListener("click",()=>{T.style=s.id;sync();});$("tsStyles").appendChild(b);});
+COLS.forEach(([n,c])=>{const b=document.createElement("button");b.type="button";b.style.background=c;b.title=n;b.setAttribute("aria-label",n);b.dataset.v=n;b.addEventListener("click",()=>{T.col=n;sync();});$("tsCols").appendChild(b);});
+PACKS.forEach(p=>{const b=document.createElement("button");b.type="button";b.dataset.v=p;const pop=p===72;if(pop)b.className="pop";b.innerHTML=`${pop?`<span class="pop-tag">Most popular</span>`:""}${p}<small id="tsPP-${p}"></small>${p>=FREE_SHIP?`<small class="fs">Free shipping</small>`:""}`;b.setAttribute("aria-label",p+" shirts");b.addEventListener("click",()=>{T.pack=p;sync();});$("tsPacks").appendChild(b);});
+SIZES.forEach(s=>{const l=document.createElement("label");l.innerHTML=`${s}<input type="number" inputmode="numeric" min="0" max="500" placeholder="0" aria-label="How many size ${s}">${SIZE_UP[s]?`<small>+${money(SIZE_UP[s])}</small>`:"<small>&nbsp;</small>"}`;
+  l.querySelector("input").addEventListener("input",e=>{T.q[s]=Math.max(0,Math.min(500,parseInt(e.target.value,10)||0));sync();});$("tsSizes").appendChild(l);});
+// ---------- step 1 ----------
+document.querySelectorAll("#tsBack button").forEach(b=>b.addEventListener("click",()=>{T.back=b.dataset.v==="1";T.view=T.back?"back":"front";sync();}));
+const isImg=f=>/^image\/(png|jpe?g|gif|webp|svg\+xml)$/.test(f.type);
+const readURL=f=>new Promise((y,n)=>{const r=new FileReader();r.onload=()=>y(r.result);r.onerror=()=>n(r.error);r.readAsDataURL(f);});
+async function setArt(side){const list=side==="F"?T.fF:T.fB,img=list.find(isImg),u=img?await readURL(img):null;if(side==="F")T.artF=u;else T.artB=u;sync();}
+function wire(side){const inp=$("tsFile"+side),dz=$("tsDrop"+side),list=()=>side==="F"?T.fF:T.fB;
+  const take=fs=>{[...fs].forEach(f=>list().push(f));T.view=side==="F"?"front":"back";setArt(side);};
+  inp.addEventListener("change",e=>{take(e.target.files);e.target.value="";});
+  ["dragenter","dragover"].forEach(t=>dz.addEventListener(t,e=>{e.preventDefault();dz.classList.add("over");}));["dragleave","drop"].forEach(t=>dz.addEventListener(t,e=>{e.preventDefault();dz.classList.remove("over");}));dz.addEventListener("drop",e=>take(e.dataTransfer.files));
+  $("tsFiles"+side).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;list().splice(+b.dataset.i,1);setArt(side);});}
+wire("F");wire("B");
+// ---------- step 2 ----------
+$("tsPickDate").addEventListener("click",()=>{T.when="date";sync();$("tsDate").focus();try{$("tsDate").showPicker();}catch(_){}});
+$("tsFlex").addEventListener("click",()=>{T.when="flex";sync();});
+const today=new Date();$("tsDate").min=new Date(today.getTime()-today.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+$("tsDate").addEventListener("input",e=>{T.date=e.target.value;sync();});
+document.querySelectorAll("#tsShip button").forEach(b=>b.addEventListener("click",()=>{T.ship=b.dataset.v;sync();}));
+const bizDays=d=>{let n=0;const t=new Date(today.getFullYear(),today.getMonth(),today.getDate());const x=new Date(d+"T00:00");while(t<x){t.setDate(t.getDate()+1);const w=t.getDay();if(w&&w<6)n++;}return n;};
+const fmtD=d=>new Date(d+"T00:00").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"});
+const rush=()=>T.when==="date"&&T.date&&bizDays(T.date)<10;
+// ---------- step 3 ----------
+document.querySelectorAll("#tsCM button").forEach(b=>b.addEventListener("click",()=>{T.cm=b.dataset.v;sync();}));
+// ---------- sync ----------
+const press=(sel,fn)=>document.querySelectorAll(sel).forEach(b=>b.setAttribute("aria-pressed",String(fn(b))));
+function ok(s){if(s===0)return count()===T.pack&&(T.when==="flex"||(T.when==="date"&&!!T.date));return true;}
+function whenTxt(){return T.when==="flex"?"No hard deadline":T.date?"Need by "+fmtD(T.date)+(rush()?" (rush)":""):"";}
+const ink=n=>n+" color"+(n>1?"s":"");
+function sumRows(){const fF=T.fF.map(f=>f.name).join(", ")||"Not uploaded yet",fB=T.fB.map(f=>f.name).join(", ")||"Not uploaded yet";
+  return [["Shirt",`${sty().name}, ${T.col}${mill()!==T.col?` (${mill()})`:""}`],["Pack",T.pack+" shirts"],
+    ...lines().map(l=>["Size "+l.s,`${l.q} × ${money(l.c)}`]),
+    ["Front print",`1 to 2 colors · ${fF}`],
+    ...(T.back?[["Back print",`1 to 2 colors · ${T.pack} × ${money(BACK_CENTS)} · ${fB}`]]:[]),
+    ...(T.ship==="ship"?[["Standard ground shipping",shipC()?moneyR(shipC()):"FREE"]]:[]),["Total",moneyR(total())],["Deadline",whenTxt()],["Pickup or shipping",T.ship==="pickup"?"In person pickup on Slater Ave":"Ship to me"]];}
+function sync(){press("#tsStyles button",b=>b.dataset.v===T.style);STYLES.forEach(s=>$("tsSP-"+s.id).textContent=money(unit(s.id))+" per shirt");
+  press("#tsCols button",b=>b.dataset.v===T.col);$("tsCname").textContent=T.col+(mill()!==T.col?` (${sty().name}: ${mill()})`:"");
+  press("#tsPacks button",b=>+b.dataset.v===T.pack);PACKS.forEach(p=>$("tsPP-"+p).textContent=money(unit(T.style,p))+"/ea");
+  const n=count(),nt=$("tsSizeNote");nt.textContent=n===T.pack?`All ${T.pack} shirts assigned.`:n<T.pack?`${n} of ${T.pack} assigned. Add ${T.pack-n} more.`:`${n} of ${T.pack}. Take off ${n-T.pack}, or pick a bigger pack.`;nt.classList.toggle("low",n!==T.pack);
+  $("tsTotL").textContent=`${T.pack} ${sty().name}${T.back?", front + back":", front print"}${T.ship==="ship"?(shipC()?", ground shipping":", free shipping"):""}`;$("tsTotV").textContent=n?moneyR(total()):"";
+  $("tsBackP").textContent=`+${money(BACK_CENTS)}/ea`;press("#tsBack button",b=>(b.dataset.v==="1")===T.back);
+  $("tsDropBW").hidden=!T.back;if(!T.back&&T.view==="back")T.view="front";press("#tsViews button",b=>b.dataset.v===T.view);
+  ["F","B"].forEach(sd=>{const l=sd==="F"?T.fF:T.fB,dz=$("tsDrop"+sd),has=l.length>0;dz.querySelector(".ico").textContent=has?"✓":"↑";dz.querySelector(".ico").classList.toggle("ok",has);
+    $("tsFiles"+sd).innerHTML=l.map((f,i)=>`<li><span>${esc(f.name)}</span><button type="button" data-i="${i}" aria-label="Remove ${esc(f.name)}">×</button></li>`).join("");});
+  press("#tsPickDate",()=>T.when==="date");press("#tsFlex",()=>T.when==="flex");$("tsDate").hidden=T.when!=="date";
+  $("tsDateNote").textContent=rush()?"That's sooner than our typical 10–14 days. We'll try, or call 714-274-9388 to talk rush.":"Typical turnaround is 10–14 days after you approve your proof.";
+  press("#tsShip button",b=>b.dataset.v===T.ship);press("#tsCM button",b=>b.dataset.v===T.cm);
+  $("tsSum").innerHTML=sumRows().map(([a,b])=>`<div><span>${a}</span><b>${esc(b)}</b></div>`).join("");
+  const ti=T.step===3?1:0;document.querySelectorAll("#tsTrack li").forEach((l,i)=>{l.className=i===ti?"on":i<ti?"done":"";});
+  document.querySelectorAll(".hs-step").forEach(s=>s.hidden=T.step===3?+s.dataset.s!==3:+s.dataset.s===3);
+  $("tsBackBtn").style.visibility=T.step?"visible":"hidden";
+  $("tsNext").innerHTML=T.step===3?`Send &amp; pay ${moneyR(total())} <span class="ar">→</span>`:`Next: Finalize &amp; Pay <span class="ar">→</span>`;
+  $("tsNext").disabled=!ok(T.step);draw();}
+function go(s){T.step=s;$("tsErr").textContent="";sync();if(innerWidth<860)document.querySelector(".hs").scrollIntoView({behavior:"smooth",block:"start"});}
+$("tsBackBtn").addEventListener("click",()=>go(0));
+$("tsNext").addEventListener("click",()=>{if(T.step<3){if(ok(0))go(3);}else send();});
+$("tsForm").addEventListener("submit",e=>{e.preventDefault();if(T.step===3)send();});
+// ---------- send ----------
+const ART_OK=/\.(png|jpe?g|gif|webp|svg|pdf|ai|eps|psd|tiff?)$/i,MAIL=`<a href="mailto:brapboxtshirt@gmail.com" style="white-space:nowrap">brapboxtshirt@gmail.com</a>`;
+const ART_ERR={too_many_files:"That's more than 5 files.",files_too_large:"That file is too big.",file_type_not_allowed:"That file type can't go through the form.",bad_file:"One of your files couldn't be read."};
+async function lead(data){if(PREVIEW){console.info("[BrapBox] preview host, order not sent",data);return {ok:true};}
+  try{const res=await fetch("/api/lead",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)});let j={};try{j=await res.json();}catch(_){}return res.ok&&j.ok?{ok:true}:{ok:false,error:j.error||("HTTP "+res.status)};}catch(e){return {ok:false,error:String(e)};}}
+async function checkout(d){if(PREVIEW){console.info("[BrapBox] preview host, checkout skipped",d);return {};}
+  try{const r=await fetch("/api/tee-checkout",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)});const j=await r.json();return r.ok&&j.url?{url:j.url}:{};}catch(_){return {};}}
+const card=`<div class="card2"><b>BrapBox Screen Printing</b><a href="https://www.google.com/maps/search/?api=1&amp;query=7501+Slater+Ave+Ste+K+Huntington+Beach+CA+92647" target="_blank" rel="noopener">7501 Slater Ave, Ste K, Huntington Beach, CA 92647</a><a href="tel:+17142749388">714-274-9388</a><a href="mailto:brapboxtshirt@gmail.com">brapboxtshirt@gmail.com</a></div>`;
+async function send(){const err=$("tsErr"),name=$("tsName").value.trim(),email=$("tsEmail").value.trim(),phone=$("tsPhone").value.trim(),em=/^\S+@\S+\.\S+$/.test(email),ph=phone.replace(/\D/g,"").length>=10;
+  if(!name){err.textContent="Add your name so we know who the shirts are for.";$("tsName").focus();return;}
+  if(!em&&!ph){err.textContent="Add an email or a phone number so we can send your proof.";$("tsEmail").focus();return;}
+  if((T.cm==="call"||T.cm==="text")&&!ph){err.textContent=`Add your phone number so we can ${T.cm} you.`;$("tsPhone").focus();return;}
+  if(T.cm==="email"&&!em){err.textContent="Add your email so we can send your proof.";$("tsEmail").focus();return;}
+  const artFail=m=>{err.innerHTML=`${esc(m)} No problem: send your order without it, then email your art to ${MAIL} with your order number. <button type="button" class="hs-link" id="tsNoArt">Send without the art</button>`;$("tsNoArt").addEventListener("click",()=>{T.skipArt=true;send();});};
+  const fl=T.skipArt?[]:[...T.fF.map(f=>["front",f]),...(T.back?T.fB.map(f=>["back",f]):[])];
+  if(fl.length>5){artFail(ART_ERR.too_many_files);return;}
+  const bad=fl.find(([,f])=>!ART_OK.test(f.name));if(bad){artFail(`We can't take ${bad[1].name} through the form.`);return;}
+  if(fl.reduce((t,[,f])=>t+f.size,0)>10*1048576){artFail("Your files are over 10 MB total.");return;}
+  err.textContent="";const d=new Date(),ref="BB-T"+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0")+"-"+Math.floor(100+Math.random()*900);
+  const nb=$("tsNext"),old=nb.innerHTML;nb.disabled=true;nb.textContent="Sending…";let files=[];
+  try{files=await Promise.all(fl.map(async([sd,f])=>({name:"tee-"+sd+"-"+f.name,type:f.type||"application/octet-stream",base64:await readURL(f)})));}catch(_){nb.disabled=false;nb.innerHTML=old;artFail(ART_ERR.bad_file);return;}
+  const summary="T-SHIRT ORDER (paid online)\n"+sumRows().map(([a,b])=>a+": "+b).join("\n")+(T.skipArt?"\n(Customer will email artwork)":"");
+  const res=await lead({type:"quote",name,org:$("tsOrg").value.trim(),email,phone,contact:T.cm,summary,when:whenTxt(),ship:T.ship==="pickup"?"In person pickup":"Ship to me",notes:$("tsNotes").value.trim(),ref,hp:$("tsHp").value,files});
+  if(!res.ok){nb.disabled=false;nb.innerHTML=old;if(ART_ERR[res.error]){artFail(ART_ERR[res.error]);return;}err.innerHTML=`Sorry, that didn't go through. Please call the shop at <a href="tel:+17142749388" style="white-space:nowrap">714-274-9388</a> and we'll take care of you.`;return;}
+  nb.textContent="Opening secure checkout…";
+  const co=await checkout({style:T.style,color:T.col,pack:T.pack,sizes:T.q,back:T.back,ref,ship:T.ship,name,email,phone});
+  if(co.url){location.href=co.url;return;}
+  nb.disabled=false;nb.innerHTML=old;
+  $("tsForm").hidden=true;document.querySelectorAll("#tsTrack li").forEach(l=>l.className="done");const dn=$("tsDone");dn.hidden=false;
+  dn.innerHTML=`<span class="tag">Order ${ref}</span><h2>Thank you, ${esc(name.split(" ")[0])}!</h2><p>We got your order for ${T.pack} ${esc(sty().name)} shirts in ${esc(T.col)}. Your total is <b>${moneyR(total())}</b>. We couldn't open checkout just now, so we'll send you a secure Square link to pay ${T.cm==="call"?"when we call":T.cm==="text"?"by text":"by email"}, along with your proof.</p>${card}
+    <p class="hs-note">Need to send artwork? Email it to <a href="mailto:brapboxtshirt@gmail.com?subject=Artwork%20for%20shirt%20order%20${ref}">brapboxtshirt@gmail.com</a> and put <b>${ref}</b> in the subject line.</p>`;
+  dn.scrollIntoView({behavior:"smooth",block:"start"});}
+sync();
+const paid=new URLSearchParams(location.search).get("paid");
+if(paid&&/^BB-T[\d-]+$/.test(paid)){$("tsForm").hidden=true;document.querySelectorAll("#tsTrack li").forEach(l=>l.className="done");const dn=$("tsDone");dn.hidden=false;
+  dn.innerHTML=`<span class="tag">Order ${esc(paid)}</span><h2>Thanks for your order!</h2><p>Your payment went through and your shirt order is in. We'll send a proof before we print. Typical turnaround is 10–14 days after you approve it.</p>${card}
+    <p class="hs-note">Need to send artwork? Email it to <a href="mailto:brapboxtshirt@gmail.com?subject=Artwork%20for%20shirt%20order%20${esc(paid)}">brapboxtshirt@gmail.com</a> and put <b>${esc(paid)}</b> in the subject line.</p>`;
+  requestAnimationFrame(()=>document.querySelector(".hs").scrollIntoView());}
+})();
+
+(()=>{const e=document.getElementById("pbLeft");if(!e)return;const d=Math.ceil((Date.parse("2027-01-11T08:00:00Z")-Date.now())/864e5);e.textContent=d>1?d+" days left":d===1?"Last day!":"";})();
+
+{const L=document.getElementById("rvList");if(L){L.addEventListener("touchstart",()=>L.classList.add("hold"),{passive:true});L.addEventListener("touchend",()=>setTimeout(()=>L.classList.remove("hold"),2500),{passive:true});}}
+
+{const S=document.querySelectorAll("#pbSlides img");if(S.length>1&&!matchMedia("(prefers-reduced-motion: reduce)").matches){let i=0;setInterval(()=>{S[i].classList.remove("on");i=(i+1)%S.length;S[i].classList.add("on");},3500);}}
+</script>
+<script src="/assets/promo.js" defer></script>
