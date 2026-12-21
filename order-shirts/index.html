@@ -83,6 +83,7 @@ else{var v=+j.value||0;if(b.ref)L("bbpx_val_"+b.ref,String(v));fbq('track','Init
 .hs-cols{display:flex;flex-wrap:wrap;gap:10px}
 .hs-cols button{width:38px;height:38px;border-radius:50%;border:2px solid rgba(255,255,255,.16);cursor:pointer;padding:0}
 .hs-cols button[aria-pressed=true]{outline:2px solid var(--brand);outline-offset:3px}
+.hs-cols button:disabled{opacity:.18;cursor:not-allowed}
 .hs-cname{color:var(--muted);font-size:.92rem;margin-top:10px}
 .hs-in,.hs-panel textarea{width:100%;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 14px}
 .hs-in::placeholder,.hs-panel textarea::placeholder{color:#6A6870;opacity:1}
@@ -188,7 +189,7 @@ else{var v=+j.value||0;if(b.ref)L("bbpx_val_"+b.ref,String(v));fbq('track','Init
 
 
 .ts-packs{margin-top:12px}.ts-packs button{position:relative}
-.ts-packs small.fs{color:var(--lime);font-weight:700}.ts-packs button[aria-pressed=true] small.fs{color:#3d6b00}.ts-packs button.pop{border:2px solid var(--brand)}.ts-have{display:flex;align-items:center;gap:10px;width:100%;margin:0 0 12px;padding:12px 16px;border-radius:var(--r);border:1.5px solid rgba(255,255,255,.22);background:transparent;color:var(--fg);font:600 .95rem/1.2 var(--sans);cursor:pointer;text-align:left}.ts-have:hover{border-color:var(--brand)}.ts-have.on{border-color:var(--brand);background:rgba(248,153,29,.14)}.ts-chk{width:20px;height:20px;flex:none;border-radius:6px;border:2px solid rgba(255,255,255,.4);display:grid;place-items:center}.ts-have.on .ts-chk{background:var(--brand);border-color:var(--brand)}.ts-have.on .ts-chk::after{content:"✓";color:#111;font-weight:900;font-size:.8rem}.ts-haven{margin:0 0 8px;color:var(--brand)}.ts-jan{margin:0 0 18px}.ts-off{display:inline-block;margin-left:4px;padding:2px 6px;border-radius:999px;background:var(--brand);color:#111;font:800 .62rem/1.2 var(--sans);letter-spacing:.03em;vertical-align:middle}#tsPacks button.off{opacity:.4;cursor:not-allowed}#tsPacks button.off s{text-decoration-thickness:2px;text-decoration-color:var(--brand)}
+.ts-packs small.fs{color:var(--lime);font-weight:700}.ts-packs button[aria-pressed=true] small.fs{color:#3d6b00}.ts-packs button.pop{border:2px solid var(--brand)}.ts-have{display:flex;align-items:center;gap:10px;width:100%;margin:0 0 12px;padding:12px 16px;border-radius:var(--r);border:1.5px solid rgba(255,255,255,.22);background:transparent;color:var(--fg);font:600 .95rem/1.2 var(--sans);cursor:pointer;text-align:left}.ts-have:hover{border-color:var(--brand)}.ts-have.on{border-color:var(--brand);background:rgba(248,153,29,.14)}.ts-chk{width:20px;height:20px;flex:none;border-radius:6px;border:2px solid rgba(255,255,255,.4);display:grid;place-items:center}.ts-have.on .ts-chk{background:var(--brand);border-color:var(--brand)}.ts-have.on .ts-chk::after{content:"✓";color:#111;font-weight:900;font-size:.8rem}.ts-haven{margin:0 0 8px;color:var(--brand)}.ts-colin{margin:4px 0 0;max-width:360px}.ts-colnote{margin:6px 0 0;color:var(--brand)}.ts-jan{margin:0 0 18px}.ts-off{display:inline-block;margin-left:4px;padding:2px 6px;border-radius:999px;background:var(--brand);color:#111;font:800 .62rem/1.2 var(--sans);letter-spacing:.03em;vertical-align:middle}#tsPacks button.off{opacity:.4;cursor:not-allowed}#tsPacks button.off s{text-decoration-thickness:2px;text-decoration-color:var(--brand)}
 .ts-packs .pop-tag{position:absolute;top:-10px;left:50%;transform:translateX(-50%);white-space:nowrap;font:800 .64rem/1 var(--sans);letter-spacing:.04em;text-transform:uppercase;padding:4px 8px;border-radius:999px;background:var(--brand);color:var(--brand-ink)}
 
 
@@ -309,6 +310,8 @@ else{var v=+j.value||0;if(b.ref)L("bbpx_val_"+b.ref,String(v));fbq('track','Init
         <span class="hs-lab">Color</span>
         <div class="hs-cols" id="tsCols" role="group" aria-label="Shirt color"></div>
         <p class="hs-cname" id="tsCname"></p>
+         <input class="hs-in ts-colin" id="tsColTxt" maxlength="40" autocomplete="off" placeholder="Want a different color? Type it here" aria-label="Type a different shirt color">
+         <p class="hs-note ts-colnote" id="tsColNote" hidden>We'll check that color is available and confirm with you before we print.</p>
         <span class="hs-lab">How many shirts?</span>
         <div class="ts-packs" id="tsPacks" role="group" aria-label="Pack size"></div>
         <span class="hs-lab">Sizes</span>
@@ -438,11 +441,11 @@ const OFFER=Date.now()<OFFER_END&&(OFFER_MODE==="all"||new URLSearchParams(locat
 const BACK_CENTS=OFFER?BACK_FULL/2:BACK_FULL;
 const SHIP_CENTS=44,FREE_SHIP=144;
 // -------------------------------------------------------------------------------------
-const COLS=[["White","#F6F6F4",{g2000:"White",nl3600:"White"}],["Black","#17171A",{g2000:"Black",nl3600:"Black"}],["Navy","#1C2740",{g2000:"Navy",nl3600:"Midnight Navy"}],["Heather Gray","#A9AAAE",{g2000:"Sport Grey",nl3600:"Heather Gray"}],["Cream","#EDE3CC",{g2000:"Natural",nl3600:"Cream"}]];
+const COLS=[["White","#F6F6F4",{g2000:"White",nl3600:"White"}],["Black","#17171A",{g2000:"Black",nl3600:"Black"}],["Navy","#1C2740",{g2000:"Navy",nl3600:"Midnight Navy"}],["Heather Gray","#A9AAAE",{g2000:"Sport Grey",nl3600:"Heather Gray"}],["Cream","#EDE3CC",{g2000:"Natural",nl3600:"Cream"}],["Safety Green","#C5E83A",{g2000:"Safety Green",nl3600:null}],["Orange","#F26B21",{g2000:"Orange",nl3600:"Classic Orange"}],["Royal Blue","#2451A6",{g2000:"Royal",nl3600:"Royal"}]];
 const money=c=>"$"+(c/100).toFixed(2),moneyR=c=>"$"+(c/100).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});
-const T={style:"g2000",col:"Black",pack:72,q:Object.fromEntries(SIZES.map(s=>[s,0])),back:false,inkF:1,inkB:1,view:"front",fF:[],fB:[],artF:null,artB:null,when:"flex",date:"",ship:"pickup",cm:"",step:0,skipArt:false,have:false};
+const T={style:"g2000",col:"Black",pack:72,q:Object.fromEntries(SIZES.map(s=>[s,0])),back:false,inkF:1,inkB:1,view:"front",fF:[],fB:[],artF:null,artB:null,when:"flex",date:"",ship:"pickup",cm:"",step:0,skipArt:false,have:false,colTxt:""};
 const PREVIEW=location.protocol==="file:"||/claude|anthropic|localhost|127\.0\.0\.1/i.test(location.hostname);
-const sty=()=>STYLES.find(s=>s.id===T.style),colr=()=>COLS.find(c=>c[0]===T.col),mill=()=>colr()[2][T.style];
+const sty=()=>STYLES.find(s=>s.id===T.style),colr=()=>T.colTxt?["Other","#8E8E93",{g2000:T.colTxt,nl3600:T.colTxt}]:COLS.find(c=>c[0]===T.col),colName=()=>T.colTxt||T.col,mill=()=>colr()[2][T.style];
 const unit=(st=T.style,p=T.pack)=>STYLES.find(s=>s.id===st).cents-PACK_OFF[p];
 const count=()=>SIZES.reduce((t,s)=>t+T.q[s],0);
 function lines(){return SIZES.filter(s=>T.q[s]).map(s=>({s,q:T.q[s],c:unit()+(SIZE_UP[s]||0)}));}
@@ -460,11 +463,11 @@ function draw(){const c=colr()[1],light=parseInt(c.slice(1,3),16)+parseInt(c.sli
     <ellipse cx="200" cy="400" rx="130" ry="10" fill="#000" opacity=".12"/>
     <path d="${BODY}" fill="${c}" stroke="${seam}" stroke-width="2" stroke-linejoin="round"/>${ph}<path d="${BODY}" fill="url(#tsLit)"/>${neck}
     <path d="M100 152 L100 120 M300 152 L300 120" stroke="${seam}" stroke-width="2"/></svg>`;
-  $("tsCap").textContent=`${sty().name} · ${T.col} · ${back?"Back":"Front"}`;}
+  $("tsCap").textContent=`${sty().name} · ${colName()} · ${back?"Back":"Front"}`;}
 document.querySelectorAll("#tsViews button").forEach(b=>b.addEventListener("click",()=>{T.view=b.dataset.v;sync();}));
 // ---------- step 0 ----------
-STYLES.forEach(s=>{const b=document.createElement("button");b.type="button";b.dataset.v=s.id;b.innerHTML=`<i>${s.tag}</i><b>${s.name}</b><span>${s.desc}</span><em id="tsSP-${s.id}"></em>`;b.addEventListener("click",()=>{T.style=s.id;sync();});$("tsStyles").appendChild(b);});
-COLS.forEach(([n,c])=>{const b=document.createElement("button");b.type="button";b.style.background=c;b.title=n;b.setAttribute("aria-label",n);b.dataset.v=n;b.addEventListener("click",()=>{T.col=n;sync();});$("tsCols").appendChild(b);});
+STYLES.forEach(s=>{const b=document.createElement("button");b.type="button";b.dataset.v=s.id;b.innerHTML=`<i>${s.tag}</i><b>${s.name}</b><span>${s.desc}</span><em id="tsSP-${s.id}"></em>`;b.addEventListener("click",()=>{T.style=s.id;if(!T.colTxt&&!COLS.find(c=>c[0]===T.col)[2][s.id])T.col="Black";sync();});$("tsStyles").appendChild(b);});
+COLS.forEach(([n,c])=>{const b=document.createElement("button");b.type="button";b.style.background=c;b.title=n;b.setAttribute("aria-label",n);b.dataset.v=n;b.addEventListener("click",()=>{T.col=n;T.colTxt="";$("tsColTxt").value="";sync();});$("tsCols").appendChild(b);});$("tsColTxt").addEventListener("input",e=>{T.colTxt=e.target.value.replace(/[<>]/g,"").trim().slice(0,40);sync();});
 PACKS.forEach(p=>{const b=document.createElement("button");b.type="button";b.dataset.v=p;if(p<MIN_PACK){b.className="off";b.disabled=true;b.innerHTML=`<s>${p}</s><small>72 min</small>`;b.setAttribute("aria-label",p+" shirts, not available, 72 minimum");$("tsPacks").appendChild(b);return;}const pop=p===72;if(pop)b.className="pop";b.innerHTML=`${pop?`<span class="pop-tag">Most popular</span>`:""}${p}<small id="tsPP-${p}"></small>${p>=FREE_SHIP?`<small class="fs">Free shipping</small>`:""}`;b.setAttribute("aria-label",p+" shirts");b.addEventListener("click",()=>{T.pack=p;sync();});$("tsPacks").appendChild(b);});
 SIZES.forEach(s=>{const l=document.createElement("label");l.innerHTML=`${s}<input type="number" inputmode="numeric" min="0" max="500" placeholder="0" aria-label="How many size ${s}">${SIZE_UP[s]?`<small>+${money(SIZE_UP[s])}</small>`:"<small>&nbsp;</small>"}`;
   l.querySelector("input").addEventListener("input",e=>{T.q[s]=Math.max(0,Math.min(500,parseInt(e.target.value,10)||0));sync();});$("tsSizes").appendChild(l);});
@@ -496,13 +499,13 @@ function ok(s){if(s===0)return count()===T.pack&&(T.when==="flex"||(T.when==="da
 function whenTxt(){return T.when==="flex"?"Production starts in January (year-end deal)":T.date?"Need by "+fmtD(T.date)+(rush()?" (rush)":""):"";}
 const ink=n=>n+" color"+(n>1?"s":"");
 function sumRows(){const fF=T.have?"Artwork on file with BrapBox":T.fF.map(f=>f.name).join(", ")||"Not uploaded yet",fB=T.have?"Artwork on file with BrapBox":T.fB.map(f=>f.name).join(", ")||"Not uploaded yet";
-  return [["Shirt",`${sty().name}, ${T.col}${mill()!==T.col?` (${mill()})`:""}`],["Pack",T.pack+" shirts"],
+  return [["Shirt",T.colTxt?`${sty().name}, ${T.colTxt} (requested color)`:`${sty().name}, ${T.col}${mill()!==T.col?` (${mill()})`:""}`],["Pack",T.pack+" shirts"],
     ...lines().map(l=>["Size "+l.s,`${l.q} × ${money(l.c)}`]),
     ["Front print",`1 to 2 colors · ${fF}`],
     ...(T.back?[[OFFER?"Back print, 50% off thru Dec 31":"Back print",`1 to 2 colors · ${T.pack} × ${money(BACK_CENTS)} · ${fB}`]]:[]),
     ...(T.ship==="ship"?[["Standard ground shipping",shipC()?moneyR(shipC()):"FREE"]]:[]),["Total",moneyR(total())],["Production","Starts in January"],["Pickup or shipping",T.ship==="pickup"?"In person pickup on Slater Ave":"Ship to me"]];}
 function sync(){press("#tsStyles button",b=>b.dataset.v===T.style);STYLES.forEach(s=>$("tsSP-"+s.id).textContent=money(unit(s.id))+" per shirt");
-  press("#tsCols button",b=>b.dataset.v===T.col);$("tsCname").textContent=T.col+(mill()!==T.col?` (${sty().name}: ${mill()})`:"");
+  press("#tsCols button",b=>!T.colTxt&&b.dataset.v===T.col);document.querySelectorAll("#tsCols button").forEach(b=>{const no=!COLS.find(c=>c[0]===b.dataset.v)[2][T.style];b.disabled=no;b.title=no?b.dataset.v+" (Gildan 2000 only)":b.dataset.v;});$("tsCname").textContent=T.colTxt?T.colTxt+" (requested)":T.col+(mill()!==T.col?` (${sty().name}: ${mill()})`:"");$("tsColNote").hidden=!T.colTxt;
   press("#tsPacks button",b=>+b.dataset.v===T.pack);PACKS.filter(p=>p>=MIN_PACK).forEach(p=>$("tsPP-"+p).textContent=money(unit(T.style,p))+"/ea");
   const n=count(),nt=$("tsSizeNote");nt.textContent=n===T.pack?`All ${T.pack} shirts assigned.`:n<T.pack?`${n} of ${T.pack} assigned. Add ${T.pack-n} more.`:`${n} of ${T.pack}. Take off ${n-T.pack}, or pick a bigger pack.`;nt.classList.toggle("low",n!==T.pack);
   $("tsTotL").textContent=`${T.pack} ${sty().name}${T.back?", front + back":", front print"}${T.ship==="ship"?(shipC()?", ground shipping":", free shipping"):""}`;$("tsTotV").textContent=n?moneyR(total()):"";
@@ -548,7 +551,7 @@ async function send(){const err=$("tsErr"),name=$("tsName").value.trim(),email=$
   const res=await lead({type:"quote",name,org:$("tsOrg").value.trim(),email,phone,contact:T.cm,summary,when:whenTxt(),ship:T.ship==="pickup"?"In person pickup":"Ship to me",notes:$("tsNotes").value.trim(),ref,hp:$("tsHp").value,files});
   if(!res.ok){nb.disabled=false;nb.innerHTML=old;if(ART_ERR[res.error]){artFail(ART_ERR[res.error]);return;}err.innerHTML=`Sorry, that didn't go through. Please call the shop at <a href="tel:+17142749388" style="white-space:nowrap">714-274-9388</a> and we'll take care of you.`;return;}
   nb.textContent="Opening secure checkout…";
-  const co=await checkout({style:T.style,color:T.col,pack:T.pack,sizes:T.q,back:T.back,offer:OFFER?"back50":"",ref,ship:T.ship,name,email,phone});
+  const co=await checkout({style:T.style,color:T.colTxt?"Other":T.col,colorText:T.colTxt,pack:T.pack,sizes:T.q,back:T.back,offer:OFFER?"back50":"",ref,ship:T.ship,name,email,phone});
   if(co.url){location.href=co.url;return;}
   nb.disabled=false;nb.innerHTML=old;
   $("tsForm").hidden=true;document.querySelectorAll("#tsTrack li").forEach(l=>l.className="done");const dn=$("tsDone");dn.hidden=false;
