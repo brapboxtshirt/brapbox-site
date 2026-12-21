@@ -131,16 +131,23 @@ export async function onRequestPost({ request, env }) {
     payment_note: `T-shirts ${ref}`,
   };
 
-  const r = await fetch("https://connect.squareup.com/v2/online-checkout/payment-links", {
+  const send = (b) => fetch("https://connect.squareup.com/v2/online-checkout/payment-links", {
     method: "POST",
     headers: {
       "Authorization": `Bearer ${env.SQUARE_ACCESS_TOKEN}`,
       "Square-Version": "2024-10-17",
       "Content-Type": "application/json",
     },
-    body: JSON.stringify(body),
+    body: JSON.stringify(b),
   });
-  const j = await r.json().catch(() => ({}));
+  let r = await send(body);
+  let j = await r.json().catch(() => ({}));
+  // Square rejects some emails/phones it can't validate: retry once without pre-filled contact info.
+  if (r.status === 400 && Object.keys(pre).length) {
+    console.log("square rejected prefill, retrying without it", JSON.stringify(j.errors || j).slice(0, 300));
+    r = await send({ ...body, idempotency_key: ref + "-" + crypto.randomUUID(), pre_populated_data: undefined });
+    j = await r.json().catch(() => ({}));
+  }
   const url = j && j.payment_link && j.payment_link.url;
   if (!r.ok || !url) {
     console.log("square checkout failed", r.status, JSON.stringify(j.errors || j).slice(0, 500));
