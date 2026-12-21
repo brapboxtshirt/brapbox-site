@@ -20,6 +20,7 @@ const SIZE_UP = { "2XL": 200, "3XL": 300, "4XL": 400 };
 const BACK_CENTS = 300;
 // Shipping: 44 cents per shirt, shown to the customer only as one "Standard ground shipping" total.
 const SHIP_CENTS = 44;
+const MIN_PACK = 72; // deal minimum (Antonio, Dec 21, 2026); 24/36/48 shown crossed out
 const FREE_SHIP_MIN = 144; // packs of 144+ ship free (Antonio, Dec 19, 2026)
 // These are already the year-end sale prices (Antonio, Dec 19, 2026). No extra discount at checkout.
 // --------------------------------------
@@ -68,7 +69,7 @@ export async function onRequestPost({ request, env }) {
     sizes[s] = q;
     n += q;
   }
-  if (!STYLES[d.style] || !COLORS[d.color] || !(pack in PACK_OFF) || n !== pack || !/^BB-T[\d-]{6,12}$/.test(ref)) {
+  if (!STYLES[d.style] || !COLORS[d.color] || !(pack in PACK_OFF) || pack < MIN_PACK || n !== pack || !/^BB-T[\d-]{6,12}$/.test(ref)) {
     return json({ ok: false, error: "bad_request" }, 400);
   }
 
