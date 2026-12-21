@@ -22,7 +22,7 @@ else{var v=+j.value||0;if(b.ref)L("bbpx_val_"+b.ref,String(v));fbq('track','Init
 </script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=701520456673046&ev=PageView&noscript=1"></noscript>
 <title>Order Custom T-Shirts Online in Huntington Beach, CA | BrapBox</title>
-<meta name="description" content="Order screen printed t-shirts online. Gildan 2000 or Next Level 3600, packs of 24 to 500, front print included. Year-end pricing through Jan 10.">
+<meta name="description" content="Order screen printed t-shirts online. Gildan 2000 or Next Level 3600, packs of 72 to 500, front print included. Year-end pricing through Jan 10.">
 <link rel="canonical" href="https://www.brapboxscreenprinting.com/order-shirts/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#101012">
@@ -31,7 +31,7 @@ else{var v=+j.value||0;if(b.ref)L("bbpx_val_"+b.ref,String(v));fbq('track','Init
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://www.brapboxscreenprinting.com/order-shirts/">
 <meta property="og:title" content="Order Custom T-Shirts Online in Huntington Beach, CA | BrapBox">
-<meta property="og:description" content="Order screen printed t-shirts online. Gildan 2000 or Next Level 3600, packs of 24 to 500, front print included. Year-end pricing through Jan 10.">
+<meta property="og:description" content="Order screen printed t-shirts online. Gildan 2000 or Next Level 3600, packs of 72 to 500, front print included. Year-end pricing through Jan 10.">
 <meta property="og:image" content="https://www.brapboxscreenprinting.com/p/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -188,7 +188,7 @@ else{var v=+j.value||0;if(b.ref)L("bbpx_val_"+b.ref,String(v));fbq('track','Init
 
 
 .ts-packs{margin-top:12px}.ts-packs button{position:relative}
-.ts-packs small.fs{color:var(--lime);font-weight:700}.ts-packs button[aria-pressed=true] small.fs{color:#3d6b00}.ts-packs button.pop{border:2px solid var(--brand)}
+.ts-packs small.fs{color:var(--lime);font-weight:700}.ts-packs button[aria-pressed=true] small.fs{color:#3d6b00}.ts-packs button.pop{border:2px solid var(--brand)}#tsPacks button.off{opacity:.4;cursor:not-allowed}#tsPacks button.off s{text-decoration-thickness:2px;text-decoration-color:var(--brand)}
 .ts-packs .pop-tag{position:absolute;top:-10px;left:50%;transform:translateX(-50%);white-space:nowrap;font:800 .64rem/1 var(--sans);letter-spacing:.04em;text-transform:uppercase;padding:4px 8px;border-radius:999px;background:var(--brand);color:var(--brand-ink)}
 
 
@@ -412,7 +412,7 @@ else{var v=+j.value||0;if(b.ref)L("bbpx_val_"+b.ref,String(v));fbq('track','Init
     </div>
     </div>
 </section>
-<section class="blk"><h2>Good to know</h2><ul class="facts"><li><b>All inclusive</b><span>Your price covers the t-shirt and the printing. No setup fees, no screen fees.</span></li><li><b>Packs</b><span>24, 36, 48, 72, 96, 144, 250 or 500 shirts. Split them across any sizes you want.</span></li><li><b>Shipping</b><span>USA only. Free standard ground shipping on 144 shirts or more. Or pick up at our Huntington Beach shop for free.</span></li><li><b>Turnaround</b><span>Typically 10–14 days after you approve your proof. Need it sooner? Call <a href="tel:+17142749388">714-274-9388</a>.</span></li><li><b>Proof first</b><span>We send a proof before anything gets printed.</span></li><li><b>Payment</b><span>Pay in full securely by card through Square when you send your order.</span></li></ul></section>
+<section class="blk"><h2>Good to know</h2><ul class="facts"><li><b>All inclusive</b><span>Your price covers the t-shirt and the printing. No setup fees, no screen fees.</span></li><li><b>Packs</b><span>72, 96, 144, 250 or 500 shirts. This deal starts at 72 pieces. Split them across any sizes you want.</span></li><li><b>Shipping</b><span>USA only. Free standard ground shipping on 144 shirts or more. Or pick up at our Huntington Beach shop for free.</span></li><li><b>Turnaround</b><span>Typically 10–14 days after you approve your proof. Need it sooner? Call <a href="tel:+17142749388">714-274-9388</a>.</span></li><li><b>Proof first</b><span>We send a proof before anything gets printed.</span></li><li><b>Payment</b><span>Pay in full securely by card through Square when you send your order.</span></li></ul></section>
 <section class="blk"><h2>More from BrapBox</h2><div class="more"><a href="/screen-printing/">Screen printing</a><a href="/printed-hats/">Printed hats</a><a href="/custom-stickers/">Custom stickers</a><a href="/embroidery/">Embroidery</a></div></section>
 </div></main>
 <footer><div class="wrap"><div class="foot-brand"><img src="/p/logo.png" alt="BrapBox Inc. logo" width="120" height="120" loading="lazy"><div class="mega-wrap"><div class="mega" aria-hidden="true">BrapBox</div></div></div>
@@ -427,14 +427,14 @@ const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({
 // ---------- PRICING (cents) — keep in sync with functions/api/tee-checkout.js ----------
 const STYLES=[{id:"g2000",name:"Gildan 2000",tag:"Affordable run",desc:"Classic heavyweight cotton tee. Great for events, crews and giveaways.",cents:944},
               {id:"nl3600",name:"Next Level 3600",tag:"Premium",desc:"Soft, fitted, retail-quality cotton tee.",cents:1054}];
-const PACK_OFF={24:0,36:25,48:50,72:75,96:100,144:125,250:150,500:200},PACKS=[24,36,48,72,96,144,250,500];
+const PACK_OFF={24:0,36:25,48:50,72:75,96:100,144:125,250:150,500:200},PACKS=[24,36,48,72,96,144,250,500],MIN_PACK=72;
 const SIZES=["S","M","L","XL","2XL","3XL","4XL"],SIZE_UP={"2XL":200,"3XL":300,"4XL":400};
 const BACK_CENTS=300;
 const SHIP_CENTS=44,FREE_SHIP=144;
 // -------------------------------------------------------------------------------------
 const COLS=[["White","#F6F6F4",{g2000:"White",nl3600:"White"}],["Black","#17171A",{g2000:"Black",nl3600:"Black"}],["Navy","#1C2740",{g2000:"Navy",nl3600:"Midnight Navy"}],["Heather Gray","#A9AAAE",{g2000:"Sport Grey",nl3600:"Heather Gray"}],["Cream","#EDE3CC",{g2000:"Natural",nl3600:"Cream"}]];
 const money=c=>"$"+(c/100).toFixed(2),moneyR=c=>"$"+(c/100).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});
-const T={style:"g2000",col:"Black",pack:48,q:Object.fromEntries(SIZES.map(s=>[s,0])),back:false,inkF:1,inkB:1,view:"front",fF:[],fB:[],artF:null,artB:null,when:"",date:"",ship:"pickup",cm:"",step:0,skipArt:false};
+const T={style:"g2000",col:"Black",pack:72,q:Object.fromEntries(SIZES.map(s=>[s,0])),back:false,inkF:1,inkB:1,view:"front",fF:[],fB:[],artF:null,artB:null,when:"",date:"",ship:"pickup",cm:"",step:0,skipArt:false};
 const PREVIEW=location.protocol==="file:"||/claude|anthropic|localhost|127\.0\.0\.1/i.test(location.hostname);
 const sty=()=>STYLES.find(s=>s.id===T.style),colr=()=>COLS.find(c=>c[0]===T.col),mill=()=>colr()[2][T.style];
 const unit=(st=T.style,p=T.pack)=>STYLES.find(s=>s.id===st).cents-PACK_OFF[p];
@@ -459,7 +459,7 @@ document.querySelectorAll("#tsViews button").forEach(b=>b.addEventListener("clic
 // ---------- step 0 ----------
 STYLES.forEach(s=>{const b=document.createElement("button");b.type="button";b.dataset.v=s.id;b.innerHTML=`<i>${s.tag}</i><b>${s.name}</b><span>${s.desc}</span><em id="tsSP-${s.id}"></em>`;b.addEventListener("click",()=>{T.style=s.id;sync();});$("tsStyles").appendChild(b);});
 COLS.forEach(([n,c])=>{const b=document.createElement("button");b.type="button";b.style.background=c;b.title=n;b.setAttribute("aria-label",n);b.dataset.v=n;b.addEventListener("click",()=>{T.col=n;sync();});$("tsCols").appendChild(b);});
-PACKS.forEach(p=>{const b=document.createElement("button");b.type="button";b.dataset.v=p;const pop=p===72;if(pop)b.className="pop";b.innerHTML=`${pop?`<span class="pop-tag">Most popular</span>`:""}${p}<small id="tsPP-${p}"></small>${p>=FREE_SHIP?`<small class="fs">Free shipping</small>`:""}`;b.setAttribute("aria-label",p+" shirts");b.addEventListener("click",()=>{T.pack=p;sync();});$("tsPacks").appendChild(b);});
+PACKS.forEach(p=>{const b=document.createElement("button");b.type="button";b.dataset.v=p;if(p<MIN_PACK){b.className="off";b.disabled=true;b.innerHTML=`<s>${p}</s><small>72 min</small>`;b.setAttribute("aria-label",p+" shirts, not available, 72 minimum");$("tsPacks").appendChild(b);return;}const pop=p===72;if(pop)b.className="pop";b.innerHTML=`${pop?`<span class="pop-tag">Most popular</span>`:""}${p}<small id="tsPP-${p}"></small>${p>=FREE_SHIP?`<small class="fs">Free shipping</small>`:""}`;b.setAttribute("aria-label",p+" shirts");b.addEventListener("click",()=>{T.pack=p;sync();});$("tsPacks").appendChild(b);});
 SIZES.forEach(s=>{const l=document.createElement("label");l.innerHTML=`${s}<input type="number" inputmode="numeric" min="0" max="500" placeholder="0" aria-label="How many size ${s}">${SIZE_UP[s]?`<small>+${money(SIZE_UP[s])}</small>`:"<small>&nbsp;</small>"}`;
   l.querySelector("input").addEventListener("input",e=>{T.q[s]=Math.max(0,Math.min(500,parseInt(e.target.value,10)||0));sync();});$("tsSizes").appendChild(l);});
 // ---------- step 1 ----------
@@ -497,7 +497,7 @@ function sumRows(){const fF=T.fF.map(f=>f.name).join(", ")||"Not uploaded yet",f
     ...(T.ship==="ship"?[["Standard ground shipping",shipC()?moneyR(shipC()):"FREE"]]:[]),["Total",moneyR(total())],["Deadline",whenTxt()],["Pickup or shipping",T.ship==="pickup"?"In person pickup on Slater Ave":"Ship to me"]];}
 function sync(){press("#tsStyles button",b=>b.dataset.v===T.style);STYLES.forEach(s=>$("tsSP-"+s.id).textContent=money(unit(s.id))+" per shirt");
   press("#tsCols button",b=>b.dataset.v===T.col);$("tsCname").textContent=T.col+(mill()!==T.col?` (${sty().name}: ${mill()})`:"");
-  press("#tsPacks button",b=>+b.dataset.v===T.pack);PACKS.forEach(p=>$("tsPP-"+p).textContent=money(unit(T.style,p))+"/ea");
+  press("#tsPacks button",b=>+b.dataset.v===T.pack);PACKS.filter(p=>p>=MIN_PACK).forEach(p=>$("tsPP-"+p).textContent=money(unit(T.style,p))+"/ea");
   const n=count(),nt=$("tsSizeNote");nt.textContent=n===T.pack?`All ${T.pack} shirts assigned.`:n<T.pack?`${n} of ${T.pack} assigned. Add ${T.pack-n} more.`:`${n} of ${T.pack}. Take off ${n-T.pack}, or pick a bigger pack.`;nt.classList.toggle("low",n!==T.pack);
   $("tsTotL").textContent=`${T.pack} ${sty().name}${T.back?", front + back":", front print"}${T.ship==="ship"?(shipC()?", ground shipping":", free shipping"):""}`;$("tsTotV").textContent=n?moneyR(total()):"";
   $("tsBackP").textContent=`+${money(BACK_CENTS)}/ea`;press("#tsBack button",b=>(b.dataset.v==="1")===T.back);
