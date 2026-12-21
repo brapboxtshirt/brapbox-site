@@ -18,6 +18,10 @@ const SIZES = ["S", "M", "L", "XL", "2XL", "3XL", "4XL"];
 const SIZE_UP = { "2XL": 200, "3XL": 300, "4XL": 400 };
 // Back print, 1 to 2 colors, per shirt.
 const BACK_CENTS = 300;
+// 50% off the back print for orders placed through Dec 31, 2026 PT (Antonio, Dec 21).
+// BACK50_MODE "link": only orders from /order-shirts/?offer=back50. "all": every order.
+const BACK50_MODE = "all";
+const BACK50_END = Date.UTC(2027, 0, 1, 8); // Jan 1, 2027 00:00 PT
 // Shipping: 44 cents per shirt, shown to the customer only as one "Standard ground shipping" total.
 const SHIP_CENTS = 44;
 const MIN_PACK = 72; // deal minimum (Antonio, Dec 21, 2026); 24/36/48 shown crossed out
@@ -39,7 +43,7 @@ const DEFAULT_LOCATION = "W5N0H5DZGV7K7";
 const json = (body, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
 
-export function price({ style, pack, sizes, back, ship }) {
+export function price({ style, pack, sizes, back, ship, backCents = BACK_CENTS }) {
   const st = STYLES[style];
   const unit = st.cents - PACK_OFF[pack];
   const lines = [];
@@ -48,7 +52,7 @@ export function price({ style, pack, sizes, back, ship }) {
     if (q) lines.push({ size: s, q, cents: unit + (SIZE_UP[s] || 0) });
   }
   let sub = lines.reduce((t, l) => t + l.q * l.cents, 0);
-  if (back) sub += pack * BACK_CENTS;
+  if (back) sub += pack * backCents;
   const shipping = ship && pack < FREE_SHIP_MIN ? pack * SHIP_CENTS : 0;
   return { st, unit, lines, shipping, total: sub + shipping };
 }
@@ -73,7 +77,9 @@ export async function onRequestPost({ request, env }) {
     return json({ ok: false, error: "bad_request" }, 400);
   }
 
-  const p = price({ style: d.style, pack, sizes, back, ship: d.ship === "ship" });
+  const back50 = Date.now() < BACK50_END && (BACK50_MODE === "all" || d.offer === "back50");
+  const backCents = back50 ? BACK_CENTS / 2 : BACK_CENTS;
+  const p = price({ style: d.style, pack, sizes, back, ship: d.ship === "ship", backCents });
   const mill = COLORS[d.color][d.style];
 
   const pre = {};
@@ -90,9 +96,9 @@ export async function onRequestPost({ request, env }) {
   }));
   if (back) {
     line_items.push({
-      name: "Back print, 1 to 2 colors",
+      name: back50 ? "Back print, 1 to 2 colors (50% off, ordered by Dec 31)" : "Back print, 1 to 2 colors",
       quantity: String(pack),
-      base_price_money: { amount: BACK_CENTS, currency: "USD" },
+      base_price_money: { amount: backCents, currency: "USD" },
       note: `Order ${ref}.`,
     });
   }
