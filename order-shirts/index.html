@@ -555,7 +555,7 @@ async function send(){const err=$("tsErr"),name=$("tsName").value.trim(),email=$
   if(co.url){location.href=co.url;return;}
   nb.disabled=false;nb.innerHTML=old;
   $("tsForm").hidden=true;document.querySelectorAll("#tsTrack li").forEach(l=>l.className="done");const dn=$("tsDone");dn.hidden=false;
-  dn.innerHTML=`<span class="tag">Order ${ref}</span><h2>Thank you, ${esc(name.split(" ")[0])}!</h2><p>We got your order for ${T.pack} ${esc(sty().name)} shirts in ${esc(T.col)}. Your total is <b>${moneyR(total())}</b>. We couldn't open checkout just now, so we'll send you a secure Square link to pay ${T.cm==="call"?"when we call":T.cm==="text"?"by text":"by email"}, along with your proof.</p>${card}
+  dn.innerHTML=`<span class="tag">Order ${ref}</span><h2>Thank you, ${esc(name.split(" ")[0])}!</h2><p>We got your order for ${T.pack} ${esc(sty().name)} shirts in ${esc(colName())}. Your total is <b>${moneyR(total())}</b>. We couldn't open checkout just now, so we'll send you a secure Square link to pay ${T.cm==="call"?"when we call":T.cm==="text"?"by text":"by email"}, along with your proof.</p>${card}
     <p class="hs-note">Need to send artwork? Email it to <a href="mailto:brapboxtshirt@gmail.com?subject=Artwork%20for%20shirt%20order%20${ref}">brapboxtshirt@gmail.com</a> and put <b>${ref}</b> in the subject line.</p>`;
   dn.scrollIntoView({behavior:"smooth",block:"start"});}
 sync();
