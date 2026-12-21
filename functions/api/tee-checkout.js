@@ -36,6 +36,9 @@ const COLORS = {
   Navy: { g2000: "Navy", nl3600: "Midnight Navy" },
   "Heather Gray": { g2000: "Sport Grey", nl3600: "Heather Gray" },
   Cream: { g2000: "Natural", nl3600: "Cream" },
+  "Safety Green": { g2000: "Safety Green", nl3600: null },
+  Orange: { g2000: "Orange", nl3600: "Classic Orange" },
+  "Royal Blue": { g2000: "Royal", nl3600: "Royal" },
 };
 const SITE = "https://www.brapboxscreenprinting.com";
 const DEFAULT_LOCATION = "W5N0H5DZGV7K7";
@@ -63,6 +66,8 @@ export async function onRequestPost({ request, env }) {
   try { d = await request.json(); } catch { return json({ ok: false, error: "bad_request" }, 400); }
 
   const pack = Number.parseInt(d.pack, 10);
+  // Customer-typed shirt color (Antonio, Dec 21). Same price; shop confirms availability.
+  const colorText = String(d.colorText || "").replace(/[^\w\s&/#'.,()-]/g, "").trim().slice(0, 40);
   const ref = String(d.ref || "");
   const back = d.back === true;
   const sizes = {};
@@ -73,14 +78,14 @@ export async function onRequestPost({ request, env }) {
     sizes[s] = q;
     n += q;
   }
-  if (!STYLES[d.style] || !COLORS[d.color] || !(pack in PACK_OFF) || pack < MIN_PACK || n !== pack || !/^BB-T[\d-]{6,12}$/.test(ref)) {
+  if (!Object.hasOwn(STYLES, d.style) || !((Object.hasOwn(COLORS, d.color) && COLORS[d.color][d.style]) || (d.color === "Other" && colorText)) || !(pack in PACK_OFF) || pack < MIN_PACK || n !== pack || !/^BB-T[\d-]{6,12}$/.test(ref)) {
     return json({ ok: false, error: "bad_request" }, 400);
   }
 
   const back50 = Date.now() < BACK50_END && (BACK50_MODE === "all" || d.offer === "back50");
   const backCents = back50 ? BACK_CENTS / 2 : BACK_CENTS;
   const p = price({ style: d.style, pack, sizes, back, ship: d.ship === "ship", backCents });
-  const mill = COLORS[d.color][d.style];
+  const mill = d.color === "Other" ? `${colorText} (requested color)` : COLORS[d.color][d.style];
 
   const pre = {};
   if (/^\S+@\S+\.\S+$/.test(d.email || "")) pre.buyer_email = String(d.email).slice(0, 200);
